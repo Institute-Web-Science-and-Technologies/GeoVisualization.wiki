@@ -8,3 +8,5 @@ Quellen:
 * http://imakewebthings.com/deck.js/
 * http://www.lsauer.com/2013/05/javascript-documentation-generator.html
 * http://smartcomments.github.io/
+* http://jekyllbootstrap.com/lessons/jekyll-introduction.html
+* http://jekyllrb.com/docs/home/
