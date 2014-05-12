@@ -1,6 +1,6 @@
-Projektpraktikum GeoVisualisierung
+## Projektpraktikum GeoVisualisierung
 
-Ideensammlung:
+# Ideensammlung:
 1)	Nachtleben Koblenz
 * 	Beliebte Bars, Kneipen, Discos (eventuell mit Freundesliste abgleichen)
 * 	Parkmöglichkeiten (Daten über Auslastung der Parkhäuser)
