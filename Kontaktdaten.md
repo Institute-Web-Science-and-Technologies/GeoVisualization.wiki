@@ -20,3 +20,9 @@ Email: geilenn@uni-koblenz.de<br>
 Skype: alexkaul06<br>
 Email: ahennrich@uni-koblenz.de<br>
 <br>
+<br>
+**Philipp Lambracht** <br>
+Skype: mothslayer42 <br>
+Email: plambracht@uni-koblenz.de<br>
+<br>
+<br>
