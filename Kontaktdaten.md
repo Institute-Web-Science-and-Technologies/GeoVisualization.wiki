@@ -1,0 +1,7 @@
+Hier könnt ihr eure Skype ID und wenn ihr wollt noch E-Mail Adresse und/oder Handynummer reinschreiben<br>
+<br>
+**Patrick Gräf**<br>
+Skype: psy685<br>
+Email: graef685@googlemail.com<br>
+Tel: 0172 2896127<br>
+<br>
