@@ -16,7 +16,7 @@ Skype: niguid7<br>
 Email: geilenn@uni-koblenz.de<br>
 <br>
 <br>
-**Alexandra Kaulfuß**
+**Alexandra Kaulfuß**<br>
 Skype: alexkaul06<br>
 Email: ahennrich@uni-koblenz.de<br>
 <br>
