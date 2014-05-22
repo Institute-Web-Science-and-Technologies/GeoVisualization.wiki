@@ -31,3 +31,8 @@ Skype: krowtenaera <br>
 Email: mgroppe@uni-koblenz.de<br>
 <br>
 <br>
+**Malte Kremer**<br>
+Skype: aerethiel. (der Punkt ist Teil des usernames) <br>
+Email: maltekremer@uni-koblenz.de<br>
+<br>
+<br>
