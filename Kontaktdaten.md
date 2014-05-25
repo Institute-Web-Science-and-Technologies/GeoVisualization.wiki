@@ -12,8 +12,6 @@ Email: nemesis81@gmx.de<br>
 <br>
 <br>
 **Nils Geilen**<br>
-Skype: niguid7<br>
-Email: geilenn@uni-koblenz.de<br>
 <br>
 <br>
 **Alexandra Kaulfuß**<br>
