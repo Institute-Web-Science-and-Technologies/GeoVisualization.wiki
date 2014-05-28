@@ -1,4 +1,4 @@
-# Projektname: (Denkmaljagt)
+# Projektname: (Denkmaljagd)
 
 Das Ziel dieses Projekts wird es sein, ein Spiel zu entwickeln, welches GPS-Koordinaten, verwendet. Es soll den Nutzern den momentanen Ort (z.B. Stadt-Teil) näher bringen. Es wird auf mobilen Geräten mit GPS-Funktion verwendet. Um es für die gängigen Betriebssysteme verwendbar zu machen, wird es als mobile Webseite entworfen.
 
