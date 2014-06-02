@@ -6,14 +6,28 @@ Das Ziel dieses Projekts wird es sein, ein Spiel zu entwickeln, welches GPS-Koor
 
 Es werden Teams gebildet. Die Teams bekommen GPS-Koordinaten (z.B. von Sehenswürdigkeiten). Ist dies erreicht, werden ortsspezifische Fragen freigeschaltet. Die Frage sollte mit den dort verfügbaren Informationen beantwortbar sein. Eine Idee ist es, die Fragen nach dem Muster von Dan Browns Roman "Illuminati" zu entwerfen, so dass sie sich nicht unbedingt mit einer Internetrecherche beantworten lassen. Um einen gewissen Anspruch zu schaffen wird das Spiel auf Punkte gespielt, Korrektheit und Schnelligkeit beim Beantworten spielt bei der Bewertung auch eine Rolle. Bei richtig beantworteten Fragen gibt es Bonuszeit bzw. Punkte. Die GPS-Koordinaten für das Spiel werden zunächst als Rundkurs, nach Tests vielleicht zufällig an die Teams ausgegeben. Das Spiel wird zunächst in einem "Storymodus" gespielt, der den Spielern ein fiktionales Szenario zwecks Motivation liefert. 
 
-**Optionale Features:**
-* ein Monster (sich bewegende GPS-Koordinate) verfolgt die Teams, dem ausgewichen werden muss.
-* zufällige Events zwischen den GPS-Koordinaten für Kurze Zeit (bringen Bonus)
-* Powerups
-* Projekt generalisieren um es ür beliebige Städte/Orte einsetzbar zu machen.
-* Kneipenmodus (für Studenten)
-* Adminoberfläche um das Spiel bequemer anzupassen.
-* "Globale" Highscoreliste
+###Optionale Features
+####Monster
+Ein Monster "jagt" die Teams. Hierbei handelt es sich um ein virtuelles Objekt auf der Karte, welches sich bewegt. Teams die dem Monster zu nahe kommen, haben mit negativen Effekten zu rechnen (Punkte Strafen, absurde Bonusfragen, etc.)
+
+
+####Zufällige Events
+Zwischen den GPS-Koordinaten tauchen zufällig Events auf. Diese sind nur für kurze Zeit sichtbar und bringen bei Abschluss den Teams Boni.
+
+#### Powerups
+Auf der Karte hat man die möglichkeit Powerups aufzusammeln. Sie verschwinden wenn sie aufgesammelt werden. Den Teams werden diverse Boni, wie z.B. Punkte Multiplikator, Bonuspunkte oder 50:50 Joker. Die Verteilung auf der Karte erfolgt zufällig.
+
+#### Generalisierung
+Mit bereitgestellten Tools ist es möglich dieses Projekt für Beliebige Orte/Städte einzusetzen. Fragen werden generisch erzeugt z.B. mit Einbeziehung von Linked Data Quellen.
+
+####Keinpenmodus
+Ein Alternativmodus nur mit dem Konzept, dass es statt auf Sehenswürdigkeiten auf Kneipen ausgelegt ist. Interessanter Modus für Studenten die neu in der Stadt sind.
+
+####Adminoberläche
+Eine Administratoroberläche die es erlaubt auch für nicht Projektentwickler das Spiel anzupassen. Eine Möglichkeit bequem weitere Fragen oder Sehenswürdigkeiten hinzuzufügen. Eventuell auch Anpassmöglichkeiten um das Spiel auf andere Orte auszulegen.
+
+#### Globale Highscoreliste
+Eine globale Highscoreliste auf dem die besten Teams gelistet sind, um eine Wettberbskomponente zu gewährleisten. Damit es nicht Eintönig wird, wenn schon der Bestmögliche Score von vielen Teams erreicht worden ist, wird der Higshcore nach einem vorher festgelegten Zyklus gelöscht. Damit die Erfolge der Teams nicht im Nichts verschwinden, werden die alten Highscores archiviert.
 
 ##Technologien
 
