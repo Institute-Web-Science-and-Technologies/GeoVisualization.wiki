@@ -20,7 +20,7 @@ Auf der Karte hat man die möglichkeit Powerups aufzusammeln. Sie verschwinden w
 #### Generalisierung
 Mit bereitgestellten Tools ist es möglich dieses Projekt für Beliebige Orte/Städte einzusetzen. Fragen werden generisch erzeugt z.B. mit Einbeziehung von Linked Data Quellen.
 
-####Keinpenmodus
+####Kneipenmodus
 Ein Alternativmodus nur mit dem Konzept, dass es statt auf Sehenswürdigkeiten auf Kneipen ausgelegt ist. Interessanter Modus für Studenten die neu in der Stadt sind.
 
 ####Adminoberläche
