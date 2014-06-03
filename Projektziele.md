@@ -29,6 +29,12 @@ Eine Administratoroberläche die es erlaubt auch für nicht Projektentwickler da
 #### Globale Highscoreliste
 Eine globale Highscoreliste auf dem die besten Teams gelistet sind, um eine Wettberbskomponente zu gewährleisten. Damit es nicht Eintönig wird, wenn schon der Bestmögliche Score von vielen Teams erreicht worden ist, wird der Higshcore nach einem vorher festgelegten Zyklus gelöscht. Damit die Erfolge der Teams nicht im Nichts verschwinden, werden die alten Highscores archiviert.
 
+#### Virtual Reality
+Einbau von VR Elementen und QR-Codes.
+
+#### Kooperativer Modus
+Möglichkeit das Spiel mit mehreren Teams kooperativ zu spielen.
+
 ##Technologien
 
 Das Projekt wird mit JavaScript umgesetzt. Es wird ein NodeJS Server aufgesetzt. Eine Datenbank (z.B. Couch-DB, Mongo-DB) zur Verwaltung der Daten für das Quiz wird angelegt. 
