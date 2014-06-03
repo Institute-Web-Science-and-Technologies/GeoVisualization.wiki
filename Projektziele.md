@@ -47,6 +47,16 @@ Potentielle Datenquellen:
 
 Für spezifische Fragen werden die Denkmäler und Sehenswürdigkeiten persönlich besucht.
 
+Potentielle Ziele:
+
+* Kurfürstliches Schloss
+* Schengelbrunnen
+* Florenzkirche
+* Deutsches Eck
+* Kaiserin Augusta Denkmal
+...
+
+
 ##Usecases
 
 Schulklassen
