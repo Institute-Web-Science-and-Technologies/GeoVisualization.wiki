@@ -15,7 +15,7 @@ Ein Monster "jagt" die Teams. Hierbei handelt es sich um ein virtuelles Objekt a
 Zwischen den GPS-Koordinaten tauchen zufällig Events auf. Diese sind nur für kurze Zeit sichtbar und bringen bei Abschluss den Teams Boni.
 
 #### Powerups
-Auf der Karte hat man die möglichkeit Powerups aufzusammeln. Sie verschwinden wenn sie aufgesammelt werden. Den Teams werden diverse Boni, wie z.B. Punkte Multiplikator, Bonuspunkte oder 50:50 Joker. Die Verteilung auf der Karte erfolgt zufällig.
+Auf der Karte hat man die möglichkeit Powerups aufzusammeln. Sie verschwinden wenn sie aufgesammelt werden. Den Teams werden diverse Boni, wie z.B. Punkte Multiplikator, Bonuspunkte oder 50:50 Joker. Die Verteilung auf der Karte erfolgt zufällig. Interaktion eventuell mit VR.
 
 #### Generalisierung
 Mit bereitgestellten Tools ist es möglich dieses Projekt für Beliebige Orte/Städte einzusetzen. Fragen werden generisch erzeugt z.B. mit Einbeziehung von Linked Data Quellen.
