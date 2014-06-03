@@ -53,8 +53,10 @@ Potentielle Ziele:
 * Schengelbrunnen
 * Florenzkirche
 * Deutsches Eck
-* Kaiserin Augusta Denkmal
-...
+* Basilika Sankt Kastor
+* Baldiun Denkmal
+* "Die vier Türme"
+* Geburtshaus von Fritz Zimmer
 
 
 ##Usecases
