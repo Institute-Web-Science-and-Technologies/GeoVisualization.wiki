@@ -1,8 +1,7 @@
 # Client
- * (Name) [Alternative]
-
+ * [Malte Kremer]
 # Server
-* (Name) [Alternative]
+* Malte Kremer
 
 # Fragen
 * (Name) [Alternative]
