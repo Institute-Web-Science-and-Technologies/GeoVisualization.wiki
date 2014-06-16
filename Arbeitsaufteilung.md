@@ -1,14 +1,13 @@
 # Client
  * [Malte Kremer]
-
+ * Philipp Lambracht
 # Server
 * Malte Kremer
 * Nils Geilen
 
 # Fragen
-* (Name) [Alternative]
 * [Nils Geilen]
-
+* [Philipp Lambracht]
 Bemerkung (Nils Geilen):
 Ich wusste jetzt nicht, welche Liste gilt, hab mal in beide rein geschrieben.
 Die Kategorie Fragen umfasst für mich vor allem die Story, also dass die Fragen am Ende zusammenpassen und Sinn ergeben müssen. Damit wir am Ende genügend interessante Fragen haben, würde ich vorschlagen, dass sich alle deswegen Gedanken machen und umschauen.
