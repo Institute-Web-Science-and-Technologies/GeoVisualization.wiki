@@ -7,9 +7,10 @@
 * Nils Geilen
 
 # Fragen
+* Jonas Lenze
 * [Nils Geilen]
 * [Philipp Lambracht]
-* Jonas Lenze
+
 
 Bemerkung (Nils Geilen):
 Ich wusste jetzt nicht, welche Liste gilt, hab mal in beide rein geschrieben.
