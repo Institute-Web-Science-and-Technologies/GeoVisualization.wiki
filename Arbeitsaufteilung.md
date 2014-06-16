@@ -3,11 +3,15 @@
 
 # Server
 * Malte Kremer
+* Nils Geilen
 
 # Fragen
 * (Name) [Alternative]
+* [Nils Geilen]
 
-
+Bemerkung (Nils Geilen):
+Ich wusste jetzt nicht, welche Liste gilt, hab mal in beide rein geschrieben.
+Die Kategorie Fragen umfasst für mich vor allem die Story, also dass die Fragen am Ende zusammenpassen und Sinn ergeben müssen. Damit wir am Ende genügend interessante Fragen haben, würde ich vorschlagen, dass sich alle deswegen Gedanken machen und umschauen.
 
 Hinweise:
 (Name) ist Platzhalter, bitte nur einmal eintragen. Wenn man Name in [] setzt, kann man alternativ Wünsche eigeben, so oft möglich wie man will.
@@ -18,6 +22,8 @@ Bsp:
 
 # Server
 * [Malte Kremer]
+* Nils Geilen
 
 # Fragen
 * Philipp Lambracht
+* [Nils Geilen]
