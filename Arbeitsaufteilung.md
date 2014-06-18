@@ -6,7 +6,7 @@
 # Server
 * Malte Kremer
 * Nils Geilen
-* Patrick Gräf
+* [Patrick Gräf]
 
 # Fragen
 * Jonas Lenze
