@@ -1,10 +1,12 @@
 # Client
  * [Malte Kremer]
  * Philipp Lambracht
+ * Patrick Gräf
 
 # Server
 * Malte Kremer
 * Nils Geilen
+* Patrick Gräf
 
 # Fragen
 * Jonas Lenze
