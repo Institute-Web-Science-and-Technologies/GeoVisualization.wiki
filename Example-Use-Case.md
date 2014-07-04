@@ -1,4 +1,4 @@
-- Eine Schulklasseauf Klassenfahrt ist in Koblenz angekommen.
+- Eine Schulklasse auf Klassenfahrt ist in Koblenz angekommen.
 - Eine Person muss das Spiel anlegen (indentifiziernder Name, PW)
 - Der Timer startet.
 - Die Schüler bilden Dreier- bis Fünfergruppen. Jede Gruppe meldet sich mit einem Handy an (Name, PW)
@@ -10,3 +10,11 @@
     - es eine Zeitbonus geben (kooperativ) oder
     - Punkte für die Gruppe (kompetitiv)
 - Am Ende muss die Story in einem dramatischen Finale stimmig aufgelöst werden.
+
+### Mögliche Zusatzfeatures
+- verschiedene Hinweise (Punkt auf der Karte, Kompaß)
+- Monster (verfolgt Spieler, Malus für gefressene Gruppe)
+- Joker (z.B. 50:50)
+- Powerups (-> Joker, Punkte, ..)
+- zusätzlich zum Storymodus noch einen kompetiven Modus
+- Möglichkeit bei niedrigem Akkustand auf das Handy eines anderen Gruppenmitglieds umzusteigen
