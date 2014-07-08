@@ -2,6 +2,7 @@
  * [Malte Kremer]
  * Philipp Lambracht
  * Patrick Gräf
+ * Martin Groppe
 
 # Server
 * Malte Kremer
