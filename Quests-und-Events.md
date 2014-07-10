@@ -18,6 +18,9 @@ Das "Spielfeld" teilt sich in 3 Bereiche auf:
 
 Ein Team muss einen Punkt halten wärend das andere "angreift". Das angreifende Team muss "Turrets" an der "Frontline" aufstellen, die das Fortress angreifen. Diese sind aus einem "Supply Depot" zu holen. Das verteidigende Team muss diese entschärfen(eventuell über Minispiel),ggf. müssen mehrere Spieler beim entschärfen helfen. Die aufgestellten "Turrets" beschädigen das "Fortress". Je länger die Verteidiger aushalten, desto mehr Punkte bekommen sie. Dannach werden die Rollen der Teams gewächselt. ZU DISKUTIEREN: Die Verteidigung endet nachdem ein Timer durchgelaufen ist oder das "Fortress" fällt. 
 
+![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/Fortress.png "Fortress")
+
+
 ###Abfangen (Interception)
 Ein Team bekommt eine Aufgabe gestellt, das andere Muss es abfangen. Hierbei haben die "Fänger" jeweils einen kleinen Ring um sich herum (Radius ist noch zu diskutieren). Mehrere Fänger müssen die Mitglieder des anderen Teams mit den mindestens zwei Radien einfangen. Das Fänger Team sieht die Positionen des anderen Teams permanent, das andere Team nur für eine gewisse Zeit, wenn jemand gefangen wurde. Eventuell könnten auch Powerups entworfen werden um das Team kurzeitig zu schützen
 
