@@ -11,6 +11,9 @@ Folgende möglichkeiten bieten sich an:
 ![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/BuildingTheWall.png "BuildingTheWall")
 
 * Mining. Das Störerteam bekommt die Möglichkeit das Ziel mit Minen zu sabotieren. Das Störer Team bekommt eine Schnellere Route zum Ziel. Das andere Team muss, wenn es angekommen ist die Mine entschärfen durch ein kleines Puzzle auf Zeit, welches einem Teammitglied zufällig zu geteilt wird. Wenn das Entschärfen scheitert, gilt die Aufgabe als gescheitert.
+
+![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/Mining.png "Mining")
+
 * Das Störer-Team bekommt die Möglichkeit Powerups einzusammeln um die Zielfindung des Gegners zu manipulieren. Dies kann z.B. den Effekt haben, dass das andere Team aufeinmal mehrerer Ziele (davon z.B. 2 Flasche) bekommt, die Wegfindung aussetzt, oder dem Team eine Störung des Smartphones vorgegaukelt wird.
 
 ### Fortress
@@ -26,6 +29,9 @@ Ein Team muss einen Punkt halten wärend das andere "angreift". Das angreifende 
 
 ###Abfangen (Interception)
 Ein Team bekommt eine Aufgabe gestellt, das andere Muss es abfangen. Hierbei haben die "Fänger" jeweils einen kleinen Ring um sich herum (Radius ist noch zu diskutieren). Mehrere Fänger müssen die Mitglieder des anderen Teams mit den mindestens zwei Radien einfangen. Das Fänger Team sieht die Positionen des anderen Teams permanent, das andere Team nur für eine gewisse Zeit, wenn jemand gefangen wurde. Eventuell könnten auch Powerups entworfen werden um das Team kurzeitig zu schützen
+
+![alt text]https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/Interception.png "Interception")
+
 
 ##Events
 ### Ausweichen (Evade)
