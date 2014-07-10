@@ -7,6 +7,9 @@ Ein Team bekommt ein Aufgabe (z.B. Rätsel lösen), ein anderes muss es dabei st
 
 Folgende möglichkeiten bieten sich an:
 * Building of THE WALL. Während das eine Team versucht das Ziel für die Aufgabe zu erreichen, versucht das andere Team das Ziel der "einzumauern". Es müssen Mauerteile gesammelt werden und um das Ziel platziert werden. Hierbei kann sich das Team in Sammler und Plazierer aufsplitten. Das andere Team muss einen weg drumm herum finden oder es muss ein Schwieriges Puzzel lösen um durch die Mauer zu kommen.
+
+![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/BuildingTheWall.png "BuildingTheWall")
+
 * Mining. Das Störerteam bekommt die Möglichkeit das Ziel mit Minen zu sabotieren. Das Störer Team bekommt eine Schnellere Route zum Ziel. Das andere Team muss, wenn es angekommen ist die Mine entschärfen durch ein kleines Puzzle auf Zeit, welches einem Teammitglied zufällig zu geteilt wird. Wenn das Entschärfen scheitert, gilt die Aufgabe als gescheitert.
 * Das Störer-Team bekommt die Möglichkeit Powerups einzusammeln um die Zielfindung des Gegners zu manipulieren. Dies kann z.B. den Effekt haben, dass das andere Team aufeinmal mehrerer Ziele (davon z.B. 2 Flasche) bekommt, die Wegfindung aussetzt, oder dem Team eine Störung des Smartphones vorgegaukelt wird.
 
