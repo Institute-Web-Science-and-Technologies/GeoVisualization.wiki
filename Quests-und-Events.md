@@ -30,7 +30,7 @@ Ein Team muss einen Punkt halten wärend das andere "angreift". Das angreifende 
 ###Abfangen (Interception)
 Ein Team bekommt eine Aufgabe gestellt, das andere Muss es abfangen. Hierbei haben die "Fänger" jeweils einen kleinen Ring um sich herum (Radius ist noch zu diskutieren). Mehrere Fänger müssen die Mitglieder des anderen Teams mit den mindestens zwei Radien einfangen. Das Fänger Team sieht die Positionen des anderen Teams permanent, das andere Team nur für eine gewisse Zeit, wenn jemand gefangen wurde. Eventuell könnten auch Powerups entworfen werden um das Team kurzeitig zu schützen
 
-![alt text]https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/Interception.png "Interception")
+![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/Interception.png "Interception")
 
 
 ##Events
