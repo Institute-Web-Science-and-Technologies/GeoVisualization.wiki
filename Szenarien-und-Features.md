@@ -1,4 +1,4 @@
-# Quests und Events
+# Szenarien und Features
 
 ## Szenarien
 
@@ -22,6 +22,15 @@
 
 ### Schneller bei einem Ort sein
  
+## Features
+
+* Mauern bauen (a)
+* Open Data (b)
+* Geschw. Messung (c)
+* Bleep unter Zug (d)
+* Gruppenchat (e)
+
+
 ![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/BuildingTheWall.png "BuildingTheWall")
 
 
