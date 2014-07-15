@@ -18,6 +18,8 @@
 
 ### Fangen einer Person
 
+![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/Interception.png "Interception")
+
 ### Ziel halten
 
 ### Denkmaljagd (b)
@@ -45,7 +47,6 @@
 
 ###Abfangen (Interception)
 
-![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/Interception.png "Interception")
 
 
 ##Events
