@@ -8,8 +8,6 @@
 
 ### Capture the Flag (c)
 
-### Einkreisen
-
 ### Ameinsenrunde
 
 ### "Einkreisen", -mauern (a)
