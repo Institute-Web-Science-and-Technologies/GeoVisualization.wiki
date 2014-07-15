@@ -14,6 +14,8 @@
 
 ### "Einkreisen", -mauern (a)
 
+![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/BuildingTheWall.png "BuildingTheWall")
+
 ### Fangen einer Person
 
 ### Ziel halten
@@ -31,7 +33,6 @@
 * Gruppenchat (e)
 
 
-![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/BuildingTheWall.png "BuildingTheWall")
 
 
 ![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/Mining.png "Mining")
