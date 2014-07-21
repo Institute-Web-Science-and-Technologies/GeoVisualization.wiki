@@ -12,14 +12,38 @@
 
 ### "Einkreisen", -mauern (a)
 ####Modi:
-* Personen einfangen:
+* Personen:
  * ein Team (Fänger) hat die Aufgabe das andere Team (Läufer) einzufangen
  * das Fänger-Team muss, Mauerknoten einsammeln. Je nach Teamgröße könnte dies wegfallen
  * Um einen Mauerknoten zu plazieren muss ein Fänger-Mitglied an der gewünschten Stelle sein
- * Sind mehere Knoten plaziert, können gerade verlaufende Verbindungen zwischen den Knoten gezogen werden
- * Steht eine solche Mauerwand werden die Mitglieder des Läuferteams gewarnt, sollten sie sich einer Mauer nähern, die genaue Position ist erst mal nicht zu sehen
- +
-![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/BuildingTheWall.png "BuildingTheWall")
+ * sind mehere Knoten plaziert, können gerade verlaufende Verbindungen zwischen den Knoten gezogen werden
+ * steht eine solche Mauerwand werden die Mitglieder des Läufer-Teams gewarnt, sollten sie sich einer Mauerwand nähern. die genaue Position ist für das Läufer-Team erst mal nicht zu sehen.
+ * berührt ein Läufer die Mäuer gilt er als Ausgeschieden, seine Letze Position wird für alle sichtbar auf der Karte angezeigt.
+ * gelingt es dem Mauerteam ein geschlossenes Vieleck zu erzeugen gelten alle Läufer, die sich noch darin befinden als Ausgeschieden.
+ * dieser Modus ist Zeitlich begrenzt
+ * Am Ende der Runde werden Punkte vergeben. Je nachdem wieviele eingefangen bzw. noch Frei sind
+* Rettung:
+ * Läufer müssen vorgebenes Ziel erreichen
+ * Fänger müssen die Zugang dazu verhindern
+ * sonst wie oben
+
+####Komponenten
+* GPS
+ * Der Server benötigt permanent die GPS-Koordinaten der Spieler
+ * Die beiden Teams sehen sich nicht
+ * Mauerknoten sind virtuelle Objekte auf der Karte
+ * Mauerwände können über Vektoren verfasst werden
+ * die Verknüpfungen der Mauerknoten sind dem Server bekannt
+ * Es werden "Kollisionsabfragen" zwischen Läufer und Mauer gemacht
+ * Entsteht ein "Mauer-Vieleck" muss innerhalb der Fläche geprüft werden, ob sich dort ein Läufer Befindet
+*Chat
+ * Teams können sich untereinander in Einem Textchat organisieren
+ * Fänger haben die möglichkeit Positionen zu Pingen, ggf. Ernennung eines Anführers der der spezielle Teamziele zuweist
+*Power-Ups
+ * Mauer für kurze Zeit sichtbar
+ * Mauerknoten Zerstören
+ * Mauerwände für kurze Zeit passierbar
+ * für kurze Zeit Positionen des Gegnerteams sicht
 
 ### Fangen einer Person
 
