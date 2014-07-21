@@ -44,6 +44,17 @@
  * Man darf sich für eine kurze Zeit schneller als die maximal zulässige Bewegungsgeschwindigkeit bewegen, wenn man die Flagge trägt
 
 ### Ameinsenrunde
+* Jeder wählt eine Rolle, entweder Arbeiterin oder Kriegerin. Im eigenen "Bau", der eigenen Basis kann man seine Rolle beliebig ändern.
+* Rollen und Positionen der Spieler sind für alle sichtbar.
+* In der Mitte des Spielfelds gibt es ca. drei "Futterquellen". Läuft eine Arbeiterin zu einer Futterquelle und dann zurück zum Bau, werden ihrem Team Punkte gutgeschrieben.
+* Befindet sich eine feindliche Kriegerin in der Nähe einer Arbeiterin aber keine verbündete Kriegerin, muss die Arbeiterin zurück zum Bau gehen, bevor sie weiterspielen darf.
+* Alternativ:
+ * Zusätzliche Rollen:
+  * Erreicht eine Arbeiterin den feindlichen Bau wird sie zur Königin, sie kann jetzt alle Ameisen ausschalten.
+  * Drohnen sehen für die Gegner aus wie Arbeiterinnen, können Arbeiterinnen ausschalten, werden aber von Kriegerinnen ausgeschaltet.
+ * Futterquellen werden versetzt, nachdem eine Arbeiterin sie besucht hat.
+ * Rollenwechsel kann kostenpflichtig sein.
+
 
 ### "Einkreisen", -mauern (a)
 ####Modi:
