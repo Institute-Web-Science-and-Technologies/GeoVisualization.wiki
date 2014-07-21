@@ -37,7 +37,7 @@
  * Es werden "Kollisionsabfragen" zwischen Läufer und Mauer gemacht
  * Entsteht ein "Mauer-Vieleck" muss innerhalb der Fläche geprüft werden, ob sich dort ein Läufer Befindet
 * Chat
- * Teams können sich untereinander in Einem Textchat organisieren
+ * Teams können sich untereinander in einem Textchat organisieren
  * Fänger haben die Möglichkeit Positionen zu Pingen, ggf. Ernennung eines Anführers der der spezielle Teamziele zuweist
 * Power-Ups
  * Mauer für kurze Zeit sichtbar
