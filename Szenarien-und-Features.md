@@ -49,11 +49,12 @@
 * In der Mitte des Spielfelds gibt es ca. drei "Futterquellen". Läuft eine Arbeiterin zu einer Futterquelle und dann zurück zum Bau, werden ihrem Team Punkte gutgeschrieben.
 * Befindet sich eine feindliche Kriegerin in der Nähe einer Arbeiterin aber keine verbündete Kriegerin, muss die Arbeiterin zurück zum Bau gehen, bevor sie weiterspielen darf.
 * Alternativ:
- * Zusätzliche Rollen:
-  * Erreicht eine Arbeiterin den feindlichen Bau wird sie zur Königin, sie kann jetzt alle Ameisen ausschalten.
-  * Drohnen sehen für die Gegner aus wie Arbeiterinnen, können Arbeiterinnen ausschalten, werden aber von Kriegerinnen ausgeschaltet.
  * Futterquellen werden versetzt, nachdem eine Arbeiterin sie besucht hat.
  * Rollenwechsel kann kostenpflichtig sein.
+* Zusätzliche Rollen:
+  * Erreicht eine Arbeiterin den feindlichen Bau wird sie zur Königin, sie kann jetzt alle Ameisen ausschalten.
+  * Drohnen sehen für die Gegner aus wie Arbeiterinnen, können Arbeiterinnen ausschalten, werden aber von Kriegerinnen ausgeschaltet.
+
 
 
 ### "Einkreisen", -mauern (a)
