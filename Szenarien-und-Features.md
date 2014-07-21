@@ -14,7 +14,7 @@
 * Ziel ist es diese aufzunehmen und in die eigene Basis zu bringen
 * Jeder Spieler kann dem gegnerischen Team die Flagge abnehmen. Diese spawnt dann wieder an einem Punkt zwischen den beiden Basen
 * Die Flagge (und somit auch der Flaggenträger) ist dauerhaft für alle Spieler sichtbar
-* Bewegt sich der Flaggenträger zu schnell, verliert er die Flagge
+* Bewegt sich der Flaggenträger zu schnell, verliert er die Flagge und diese spawnt wieder
 
 #####Jedes Team hat eine eigene Flagge
 * Jedes Team hat eine Basis
@@ -22,7 +22,7 @@
 * Die Flaggen beider Teams sind dauerhaft auf der Karte sichtbar
 * Ziel ist es die gegnerische Flagge in die eigene Basis zu bringen, während sich die eigene Flagge auch im Besitz des eigenen Teams befindet
 * Wurde die eigene Flagge zurückerobert, landet sie sofort wieder in der eigenen Basis
-* Bewegt sich der Flaggenträger zu schnell, verliert er die Flagge
+* Bewegt sich der Flaggenträger zu schnell, verliert er die Flagge und sie landet wieder in der gegnerischen Basis
 
 ####Komponenten:
 * GPS:
