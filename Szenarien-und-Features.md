@@ -33,20 +33,6 @@
 * Gruppenchat (e)
 
 
-
-
-![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/Mining.png "Mining")
-
-
-
-
-![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/Fortress.png "Fortress")
-
-
-###Abfangen (Interception)
-
-
-
 ##Events
 ### Ausweichen (Evade)
 Die Teams dürfen sich nicht bis auf einen gewissen Radius nähern. Die Positionen des anderen Teams werden nur kurz angezeigt. Wenn sich die Teams begegnen gibt es Strafen (Noch zu diskutieren). Powerups können die Anzeigezeit des Anderen Teams verlängern.
