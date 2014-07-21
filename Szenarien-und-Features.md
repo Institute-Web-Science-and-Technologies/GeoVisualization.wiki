@@ -12,7 +12,7 @@
 * Die Flaggen beider Teams sind dauerhaft auf der Karte sichtbar
 * Ziel ist es die gegnerische Flagge in die eigene Basis zu bringen, während sich die eigene Flagge auch im Besitz des eigenen Teams befindet
 * Wurde die eigene Flagge zurückerobert, landet sie sofort wieder in der eigenen Basis
-* bewegt sich der Flaggenträger zu schnell, verliert er die Flagge
+* Bewegt sich der Flaggenträger zu schnell, verliert er die Flagge
 
 ####Komponenten:
 * GPS:
