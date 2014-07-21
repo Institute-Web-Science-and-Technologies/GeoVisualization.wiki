@@ -73,7 +73,12 @@
  * Entsteht ein "Mauer-Vieleck" muss innerhalb der Fläche geprüft werden, ob sich dort ein Läufer Befindet
 * Chat
  * Teams können sich untereinander in einem Textchat organisieren
- * Fänger haben die Möglichkeit Positionen zu Pingen, ggf. Ernennung eines Anführers der der spezielle Teamziele zuweist
+ * Möglichkeit Positionen zu Pingen, ggf. Ernennung eines Anführers der der spezielle 
+Teamziele zuweist
+* GUI
+ * Anzeige der zur Verfügung stehenden Mauerknoten
+ * Button zum Plazieren der Mauerknoten mit zusätzlicher Abfrage ob Mauerknoten hier plaziert werden soll
+ * Anzeige eines Warnhinweis, wenn Läufer nahe an einer Mauer
 * Power-Ups
  * Mauer für kurze Zeit sichtbar
  * Mauerknoten Zerstören
