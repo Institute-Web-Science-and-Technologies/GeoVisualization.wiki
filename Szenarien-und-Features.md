@@ -7,6 +7,16 @@
 ### Area Controll
 
 ### Capture the Flag (c)
+####Modi:
+#####Einzelflagge
+* Jedes Team hat eine Basis
+* Auf der Karte erscheint eine Flagge (ungefähr gleicher Abstand zu beiden Basen)
+* Ziel ist es diese aufzunehmen und in die eigene Basis zu bringen
+* Jeder Spieler kann dem gegnerischen Team die Flagge abnehmen. Diese spawnt dann wieder an einem Punkt zwischen den beiden Basen
+* Die Flagge (und somit auch der Flaggenträger) ist dauerhaft für alle Spieler sichtbar
+* Bewegt sich der Flaggenträger zu schnell, verliert er die Flagge
+
+#####Jedes Team hat eine eigene Flagge
 * Jedes Team hat eine Basis
 * Jedes Team besitzt eine Flagge, die in der eigenen Basis stationiert ist
 * Die Flaggen beider Teams sind dauerhaft auf der Karte sichtbar
@@ -27,8 +37,8 @@
 * GUI:
  * Zum Aufnehmen einer Flagge muss ein Button gedrückt werden
  * Zum Abnehmen der eigenen Flagge von den Gegnern muss ebenfalls ein Button gedrückt werden
- * Es werden Warnungen ausgegeben, wenn die eigene Flagge gestohlen wurde
- * Weiterhin wird angezeigt, wenn die eigene Flagge zurückerobert wurde
+ * Es werden Warnungen ausgegeben, wenn eine Flagge gestohlen wurde
+ * Weiterhin wird angezeigt, wenn eine Flagge zurückerobert wurde
 * Powerups (Shop)
  * Man erkennt für eine kurze Zeit die Positionen der gegnerischen Spieler
  * Man darf sich für eine kurze Zeit schneller als die maximal zulässige Bewegungsgeschwindigkeit bewegen, wenn man die Flagge trägt
