@@ -17,7 +17,7 @@
  * das Fänger-Team muss, Mauerknoten einsammeln. Je nach Teamgröße könnte dies wegfallen
  * Um einen Mauerknoten zu plazieren muss ein Fänger-Mitglied an der gewünschten Stelle sein
  * sind mehere Knoten plaziert, können gerade verlaufende Verbindungen zwischen den Knoten gezogen werden
- * steht eine solche Mauerwand werden die Mitglieder des Läufer-Teams gewarnt, sollten sie sich einer Mauerwand nähern. die genaue Position ist für das Läufer-Team erst mal nicht zu sehen.
+ * steht eine solche Mauerwand werden die Mitglieder des Läufer-Teams gewarnt, sollten sie sich einer Mauerwand nähern. die genaue Position ist für das Läufer-Team erst mal nicht zu sehen
  * berührt ein Läufer die Mäuer gilt er als Ausgeschieden, seine Letze Position wird für alle sichtbar auf der Karte angezeigt.
  * gelingt es dem Mauerteam ein geschlossenes Vieleck zu erzeugen gelten alle Läufer, die sich noch darin befinden als Ausgeschieden.
  * dieser Modus ist Zeitlich begrenzt
