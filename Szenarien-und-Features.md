@@ -7,6 +7,31 @@
 ### Area Controll
 
 ### Capture the Flag (c)
+* Jedes Team hat eine Basis
+* Jedes Team besitzt eine Flagge, die in der eigenen Basis stationiert ist
+* Die Flaggen beider Teams sind dauerhaft auf der Karte sichtbar
+* Ziel ist es die gegnerische Flagge in die eigene Basis zu bringen, während sich die eigene Flagge auch im Besitz des eigenen Teams befindet
+* Wurde die eigene Flagge zurückerobert, landet sie sofort wieder in der eigenen Basis
+* bewegt sich der Flaggenträger zu schnell, verliert er die Flagge
+
+####Komponenten:
+* GPS:
+ * Der Server empfängt durchgehend die GPS-Positionen der Spieler
+ * Die eigene und gegnerische Basis ist für jeden Spieler sichtbar
+ * Man sieht die GPS-Positionen der eigenen Teammitglieder, jedoch nicht die der Gegner
+ * Die Flaggen (und somit auch die Flaggenträger) sind dauerhaft auf der Karte sichtbar
+ * Es wird die Bewegungsgeschwindigkeit der Flaggenträger gemessen
+ * Es werden Abstandsmessungen zwischen Flaggen (Flaggenträgern) und Spielern durchgeführt
+* Chat:
+ * Man hat die Möglichkeit mit eigenen Teammitgliedern per Chat zu unterhalten
+* GUI:
+ * Zum Aufnehmen einer Flagge muss ein Button gedrückt werden
+ * Zum Abnehmen der eigenen Flagge von den Gegnern muss ebenfalls ein Button gedrückt werden
+ * Es werden Warnungen ausgegeben, wenn die eigene Flagge gestohlen wurde
+ * Weiterhin wird angezeigt, wenn die eigene Flagge zurückerobert wurde
+* Powerups (Shop)
+ * Man erkennt für eine kurze Zeit die Positionen der gegnerischen Spieler
+ * Man darf sich für eine kurze Zeit schneller als die maximal zulässige Bewegungsgeschwindigkeit bewegen, wenn man die Flagge trägt
 
 ### Ameinsenrunde
 
