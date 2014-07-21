@@ -36,10 +36,10 @@
  * die Verknüpfungen der Mauerknoten sind dem Server bekannt
  * Es werden "Kollisionsabfragen" zwischen Läufer und Mauer gemacht
  * Entsteht ein "Mauer-Vieleck" muss innerhalb der Fläche geprüft werden, ob sich dort ein Läufer Befindet
-*Chat
+* Chat
  * Teams können sich untereinander in Einem Textchat organisieren
- * Fänger haben die möglichkeit Positionen zu Pingen, ggf. Ernennung eines Anführers der der spezielle Teamziele zuweist
-*Power-Ups
+ * Fänger haben die Möglichkeit Positionen zu Pingen, ggf. Ernennung eines Anführers der der spezielle Teamziele zuweist
+* Power-Ups
  * Mauer für kurze Zeit sichtbar
  * Mauerknoten Zerstören
  * Mauerwände für kurze Zeit passierbar
