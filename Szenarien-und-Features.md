@@ -73,6 +73,25 @@
   * Erreicht eine Arbeiterin den feindlichen Bau wird sie zur Königin, sie kann jetzt alle Ameisen ausschalten.
   * Drohnen sehen für die Gegner aus wie Arbeiterinnen, können Arbeiterinnen ausschalten, werden aber von Kriegerinnen ausgeschaltet.
 
+####Komponenten:
+
+* GPS:
+ * Der Server empfängt durchgehend die GPS-Positionen der Spieler
+ * Die eigene und gegnerische Basis ist für jeden Spieler sichtbar 
+ * Man sieht die GPS-Positionen aller Spieler und deren Rolle (evtl. erst, wenn sie in der Nähe sind)
+ * Die Königin ist immer für alle sichtbar
+ * Es werden Abstandsmessungen zwischen gegnerischen Kriegern zu Arbeitern durchgeführt
+
+* Chat:
+ * Man hat die Möglichkeit mit eigenen Teammitgliedern per Chat zu kommunizieren
+* GUI:
+ * Zum Aufnehmen einer Nahrung (Arbeiter) muss ein Button gedrückt werden
+ * Zum "Ausschalten" einer gegnerischen Ameise (Krieger) muss ebenfalls ein Button gedrückt werden
+ * Es wird eine Warnung ausgegeben, wenn eine Ameise zur Königin wird
+* Powerups (Shop)
+ * Drohne
+ * Kein Versetzen der Futterstelle
+ * mehr Nahrung gleichzeitig tragen
 
 
 ### "Einkreisen", -mauern (a)
