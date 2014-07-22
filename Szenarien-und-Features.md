@@ -22,6 +22,7 @@
  * Die GUI stellt für jeden Punkt da, von welchem Team er kontrolliert wird
 * Chat:
  * Man hat die Möglichkeit mit eigenen Teammitgliedern per Chat zu unterhalten
+
 ### Capture the Flag (c)
 ####Modi:
 #####Einzelflagge
