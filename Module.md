@@ -1,8 +1,16 @@
 1. POI
   * Personen
+  * Sehenswürdigkeiten
   * Gegenstände
-  1. Nahrung (Ameisenrunde)
-  2. Fahne (Capture the Flag
-2. Fähigkeiten
-   * Mauern bauen
+    * Nahrung (Ameisenrunde)
+    * Fahne (Capture the Flag)
+    * Power-Ups
+    * Virtuelle Objekte (z.B. Mauern)
 
+2. Fähigkeiten
+  * Mauern bauen
+  * Gegnererische Spieler schlagen (virtuell)
+  * Objekte tragen
+3. Chat
+4. Sichtbarkeit der Spieler
+   
