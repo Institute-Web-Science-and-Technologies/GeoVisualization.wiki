@@ -15,6 +15,6 @@
 5. Navigationsarten
    * Position direkt anzeigen
    * Ping
-   * Navigationsseiten
+   * Navigationspfeile
 
    
