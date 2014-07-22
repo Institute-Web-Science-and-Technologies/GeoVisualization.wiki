@@ -152,16 +152,6 @@ Teamziele zuweist
  * Mauerwände für kurze Zeit passierbar
  * für kurze Zeit Positionen des Gegnerteams sicht
 
-### Fangen einer Person
-
-![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pr%C3%A4sentationen/Skizzen/Interception.png "Interception")
-
-### Ziel halten
-
-### Denkmaljagd (b)
-
-### Schneller bei einem Ort sein
- 
 ## Features
 
 * Mauern bauen (a)
