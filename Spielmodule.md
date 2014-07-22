@@ -12,4 +12,9 @@
   * Objekte tragen
 3. Chat
 4. Sichtbarkeit der Spieler
+5. Navigationsarten
+   * Position direkt anzeigen
+   * Ping
+   * Navigationsseiten
+
    
