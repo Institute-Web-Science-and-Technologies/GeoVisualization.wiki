@@ -4,8 +4,24 @@
 
 ### Basis Gründung
 
-### Area Controll
-
+### Area Control
+* Klassisches Domination
+* Teams können Punkte auf der Karte einnehmen, werden dafür mit Punkten pro Zeit belohnt
+* Denkbar sind folgende Modis:
+ * Einnahme durch Überzahl
+ * Einnahme durch mini-CTF, sprich man bringt einen virtuellen Gegenstand zurück zur Basis, dann gehört einem der Punkt, bis der Gegner das gleiche macht.
+######Komponenten:
+* GPS
+ * Der Server empfängt durchgehend die Position aller Spieler
+ * Der Server sendet einmal am Anfang der Runde die Position aller Einnahme-Punkte und updated, wenn ein Team einen Punkt einnimmt
+ * Die Smartphones senden das Team an den Server, wenn ein Punkt übernommen wird
+ * Die Smartphones berechnen die Distanz zu Einnahme-Punkten und senden an den Server, wenn die Person nah genug zum Einnehmen ist
+*GUI
+ * Die GUI stellt die Position aller Einnahme-Punkte dar
+ * Die GUI zeigt alle verbündeten Spieler an
+ * Die GUI stellt für jeden Punkt da, von welchem Team er kontrolliert wird
+* Chat:
+ * Man hat die Möglichkeit mit eigenen Teammitgliedern per Chat zu unterhalten
 ### Capture the Flag (c)
 ####Modi:
 #####Einzelflagge
