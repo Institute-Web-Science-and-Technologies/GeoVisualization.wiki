@@ -10,7 +10,7 @@
 * Denkbar sind folgende Modis:
  * Einnahme durch Überzahl
  * Einnahme durch mini-CTF, sprich man bringt einen virtuellen Gegenstand zurück zur Basis, dann gehört einem der Punkt, bis der Gegner das gleiche macht.
-######Komponenten:
+#####Komponenten:
 * GPS
  * Der Server empfängt durchgehend die Position aller Spieler
  * Der Server sendet einmal am Anfang der Runde die Position aller Einnahme-Punkte und updated, wenn ein Team einen Punkt einnimmt
