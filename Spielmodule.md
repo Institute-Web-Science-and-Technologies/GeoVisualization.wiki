@@ -1,6 +1,7 @@
 1. POI
   * Personen
   * Sehenswürdigkeiten
+    * Basen
   * Gegenstände
     * Nahrung (Ameisenrunde)
     * Fahne (Capture the Flag)
