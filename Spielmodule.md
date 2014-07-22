@@ -1,4 +1,3 @@
-
 1. POI
   * Personen
   * Sehenswürdigkeiten
@@ -7,7 +6,6 @@
     * Fahne (Capture the Flag)
     * Power-Ups
     * Virtuelle Objekte (z.B. Mauern)
-
 2. Fähigkeiten
   * Mauern bauen
   * Gegnererische Spieler schlagen (virtuell)
