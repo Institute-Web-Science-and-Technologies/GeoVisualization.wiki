@@ -12,23 +12,42 @@ Die Teams bekommen Vorschläge, wo sie ihre Basis gründen können. Dies sind PO
 **Kernkomponenten:**
 
 1. Textchat
-   * Möglichkeit der Teams untereinander zu kommunizieren (Client)
+    1. Möglichkeit der Teams untereinander zu kommunizieren
 
 2. GPS-Abhängige Komponenten
-   * Anzeigen der Basen (Client)
-   * Anzeigen des Zielobjektes (z.B. Flagge) (Client)
-   * Anzeigen der aktuellen Positionen der Teammitglieder (Client)
-   * Distanzmessung zu POIs (Spieler, Basen virtuelle Objekte) zwecks Interaktionsaktionsmöglichkeiten
+   1. Anzeigen der Basen (Client)
+   2. Anzeigen des Zielobjektes (z.B. Flagge)
+   3. Anzeigen der aktuellen Positionen der Teammitglieder
+   4. Distanzmessung zu POIs (Spieler, Basen, virtuelle Objekte) zwecks Interaktionsaktionsmöglichkeiten
+     * anderen Spieler angreifen
+     * Basis einnehmen
+     * Virtuelle Objekte
 
 3. Virtuelle Objekte
-   * Spieler haben die möglichkeit virtuelle Objekte (z.B. Flaggge) aufzusammeln (Client)
-   * Virtuelle Objekte bewegen sich (z.B. durch Spieler) auf der Karte
+   1. Spieler haben die möglichkeit virtuelle Objekte (z.B. Flagge) aufzusammeln
+   2. Virtuelle Objekte bewegen sich (z.B. durch Spieler) auf der Karte
 
 
 **Zusatzkomponenten**
 
+4. Klassenwahl
+  1. Möglichkeit zwischen verschiedenen Klassen zu wählen, mit unterschiedlichen Fähigkeiten
+
+5. Mauerbau
+  1. Plazieren eines Mauerknoten
+  2. Ziehen einer Mauerwand zwischen zwei Knoten und Interaktionsmöglichkeiten als virtuelles Hindernis
+  3. "Kollisionsabfrage" ob Spieler Mauer berührt bzw. durchschritten hat
+
+6. Geschwindikeitsmessung
+  1. Verlust eines Objektes (z.B. Flagge) wenn man sich zu schnell damit bewegt.
+
+7. Power-Ups
+  1. Aufsammeln und verwenden von Power-Ups
+  2. Manipulation von verschiedenen Objekten, Bedingungen während eines Szenarios
+
+
 ## Szenarien
-Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. 
+Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. Die weiteren Szenarien sind erst mal Optional.
 ### Capture the Flag (c)
 ####Modi:
 #####Einzelflagge
@@ -66,25 +85,6 @@ Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert.
  * Man erkennt für eine kurze Zeit die Positionen der gegnerischen Spieler
  * Man darf sich für eine kurze Zeit schneller als die maximal zulässige Bewegungsgeschwindigkeit bewegen, wenn man die Flagge trägt
 
-### Area Control
-* Klassisches Domination
-* Teams können Punkte auf der Karte einnehmen, werden dafür mit Punkten pro Zeit belohnt
-* Denkbar sind folgende Modis:
- * Einnahme durch Überzahl
- * Einnahme durch mini-CTF, sprich man bringt einen virtuellen Gegenstand zurück zur Basis, dann gehört einem der Punkt, bis der Gegner das gleiche macht.
-
-#####Komponenten:
-* GPS
- * Der Server empfängt durchgehend die Position aller Spieler
- * Der Server sendet einmal am Anfang der Runde die Position aller Einnahme-Punkte und updated, wenn ein Team einen Punkt einnimmt
- * Die Smartphones senden das Team an den Server, wenn ein Punkt übernommen wird
- * Die Smartphones berechnen die Distanz zu Einnahme-Punkten und senden an den Server, wenn die Person nah genug zum Einnehmen ist
-*GUI
- * Die GUI stellt die Position aller Einnahme-Punkte dar
- * Die GUI zeigt alle verbündeten Spieler an
- * Die GUI stellt für jeden Punkt da, von welchem Team er kontrolliert wird
-* Chat:
- * Man hat die Möglichkeit mit eigenen Teammitgliedern per Chat zu unterhalten
 
 ### Ameinsenrunde
 * Jeder wählt eine Rolle, entweder Arbeiterin oder Kriegerin. Im eigenen "Bau", der eigenen Basis kann man seine Rolle beliebig ändern.
