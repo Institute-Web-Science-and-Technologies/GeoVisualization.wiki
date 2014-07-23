@@ -14,10 +14,12 @@ TODO
 
 **Kernkomponenten:**
 
-1. Textchat
-    1. Möglichkeit der Teams untereinander zu kommunizieren
+1. Kommunikation
+    1. Möglichkeit der Teams untereinander zu kommunizieren (Textchat)
+    2. Übermittlung der GPS-Positionen von anderen Mitspielern, und virtuellen Objekten
 
 2. GPS-Abhängige Komponenten
+   1. Anzeigen der Karte des Spielgebietes
    1. Anzeigen der Basen (Client)
    2. Anzeigen des Zielobjektes (z.B. Flagge)
    3. Anzeigen der aktuellen Positionen der Teammitglieder
