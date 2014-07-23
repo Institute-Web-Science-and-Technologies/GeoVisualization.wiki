@@ -1,22 +1,15 @@
-# Technischer Ablauf
+# Beschreibung
 
-Der Server ist ein Node.js-Server. Die Clients sind Android-Apps.
+Ziel dieses Projektes ist es ein Spiel zu entwickeln, welches mittels Smartphone über einen GPS-Sensor gespielt wird. Die Entwicklung findet auf Android statt. Zwei Teams treten in verschiednen Szenarien gegeneinander an, die für ca. 20-30 Angelegt sind. Es wird Sessions geben, die von Spielern erstellt werden und auf einem Server aufgelistet sind. Diesen Sessions können dann Spieler beitreten und sich für ein Team entscheiden. Sind genug Spieler vorhanden, kann die Session gestartet werden. Verschiedene Szenarien werden gespielt und die Leistung der Teams wird bewertet. Am Ende gibt es ein Gewinner-Team.
 
-Als Spielfeld kann beispielsweise der Uni-Campus dienen.
+# Ablauf
+Der Nutzer startet das Spiel. Zu Beginn bekommt der Nutzer eine ID zugeschrieben und kann einen Nickname wählen. Nun hat er die wahl eine neue Session anzulegen oder einer Session beizutreten. Wird eine Session erstellt, kann der Nutzer einen Namen und ein Passwort festlegen oder die Session "offen" lassen, so das zufällige Spieler beitreten können. Der Session wird eine ID zugewissen. Diese Daten kann der Ersteller anderen Nutzern zukommen lassen, damit sie dem Spiel beitreten können. Der Nutzer kann sich nun für eines von zwei Teams entscheiden. Haben sich genug Nutzer eingefunden, kann das Spiel gestartet werden. Hierzu erfolgt ein Mehrheitsvotum wer bereit ist um die Session zu starten. Sind über die Hälfte der Spieler bereit kann ein Startcountdown erzwungen werden.
 
-Szenarien sind ca. 20 min lange Spielrunden mit eigenen Regeln und Zielen. Es gibt zwei Teams, die in jedem Szenario gegeneinander antreten. Alternativ kann es auch Szenarios für mehrere Teams geben.
+# Komponenten
 
-Ein Client versucht ein Spiel zu eröffnen, dazu sendet er dem Server ein PW und einen identifizierenden Namen. Wurde ein Spiel erfolgreich eröffnet melden sich alle Clients als Spieler an. Jeder Spieler hat einen identifizierenden Namen. War die Anmeldung erfolgreich, tritt ein Spieler einem der beiden Teams bei.
+1. Client
 
-Der Server hält eine Liste aller Clients. Diese Liste enthält die Positionen und den Zustand der Spieler. Der Zustand kann durch Interaktion mit virtuellen Objekten (z.B. Aufsammeln von Powerups) und anderen Spielern verändert werden. Ca. alle 0,1 sec informiert jeder Client den Server über seine Position. Der Server updatet die Liste und sendet dem Client die gesamte Liste.
-
-Eine weitere Liste enthält alle auf dem Spielfeld vorhandenen virtuellen Objekte, mit denen Spieler interagieren können. Auch diese Liste sendet der Sever dem Client. Löst z.B die Kollision eines Spielers mit einem Objekt ein Ereignis aus, updatet der Server die Listen und informiert alle Clients.
-
-Empfängt ein Client diese Informationen, stellt er jenach Zustand und Szenario eine Auswahl der empfangenen Informationen dar (z.B. alle verbündeten und genügend nahen Spieler).
-
-Alternativ kann der Server anhand des Zustands und des Szenarien auswählen, welche Informationen welchem Client übertragen werden.
-
-# Szenarien und Features
+2. Server
 
 ## Szenarien
 
