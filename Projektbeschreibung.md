@@ -45,10 +45,18 @@ Die Teams bekommen Vorschläge, wo sie ihre Basis gründen können. Dies sind PO
   1. Aufsammeln und verwenden von Power-Ups
   2. Manipulation von verschiedenen Objekten, Bedingungen während eines Szenarios
 
+8. Erweiterte Kommunikation
+  1. Pingen, einblenden von Positionen
+
 
 ## Szenarien
 Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. Die weiteren Szenarien sind erst mal Optional.
-### Capture the Flag (c)
+### Capture the Flag
+####Komponenten
+1. Vollständig
+2. Vollständig
+3. Vollständig
+
 ####Modi:
 #####Einzelflagge
 * Jedes Team hat eine Basis
@@ -65,25 +73,6 @@ Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. Die weite
 * Ziel ist es die gegnerische Flagge in die eigene Basis zu bringen, während sich die eigene Flagge auch im Besitz des eigenen Teams befindet
 * Wurde die eigene Flagge zurückerobert, landet sie sofort wieder in der eigenen Basis
 * Bewegt sich der Flaggenträger zu schnell, verliert er die Flagge und sie landet wieder in der gegnerischen Basis
-
-####Komponenten:
-* GPS:
- * Der Server empfängt durchgehend die GPS-Positionen der Spieler
- * Die eigene und gegnerische Basis ist für jeden Spieler sichtbar
- * Man sieht die GPS-Positionen der eigenen Teammitglieder, jedoch nicht die der Gegner
- * Die Flaggen (und somit auch die Flaggenträger) sind dauerhaft auf der Karte sichtbar
- * Es wird die Bewegungsgeschwindigkeit der Flaggenträger gemessen
- * Es werden Abstandsmessungen zwischen Flaggen (Flaggenträgern) und Spielern durchgeführt
-* Chat:
- * Man hat die Möglichkeit mit eigenen Teammitgliedern per Chat zu unterhalten
-* GUI:
- * Zum Aufnehmen einer Flagge muss ein Button gedrückt werden
- * Zum Abnehmen der eigenen Flagge von den Gegnern muss ebenfalls ein Button gedrückt werden
- * Es werden Warnungen ausgegeben, wenn eine Flagge gestohlen wurde
- * Weiterhin wird angezeigt, wenn eine Flagge zurückerobert wurde
-* Powerups (Shop)
- * Man erkennt für eine kurze Zeit die Positionen der gegnerischen Spieler
- * Man darf sich für eine kurze Zeit schneller als die maximal zulässige Bewegungsgeschwindigkeit bewegen, wenn man die Flagge trägt
 
 
 ### Ameinsenrunde
