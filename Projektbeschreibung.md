@@ -164,3 +164,5 @@ Das Projekt teilt sich in 2 Systme mit unterschiedlichen Funktionalitäten auf.
 2. Funtionalitäten
    * Bereitstellen eines Chats
    + ....
+
+#Zeitplan (UNDER CONSTRUCTION)
