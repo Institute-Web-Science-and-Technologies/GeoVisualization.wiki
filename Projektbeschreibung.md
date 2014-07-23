@@ -15,9 +15,15 @@ Die Teams bekommen Vorschläge, wo sie ihre Basis gründen können. Dies sind PO
    * Möglichkeit der Teams untereinander zu kommunizieren (Client)
 
 2. GPS-Abhängige Komponenten
-   * Anzeigen der Basen (Client
+   * Anzeigen der Basen (Client)
    * Anzeigen des Zielobjektes (z.B. Flagge) (Client)
    * Anzeigen der aktuellen Positionen der Teammitglieder (Client)
+   * Distanzmessung zu POIs (Spieler, Basen virtuelle Objekte) zwecks Interaktionsaktionsmöglichkeiten
+
+3. Virtuelle Objekte
+   * Spieler haben die möglichkeit virtuelle Objekte (z.B. Flaggge) aufzusammeln (Client)
+   * Virtuelle Objekte bewegen sich (z.B. durch Spieler) auf der Karte
+
 
 **Zusatzkomponenten**
 
