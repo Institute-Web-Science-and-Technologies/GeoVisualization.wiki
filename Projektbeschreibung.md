@@ -7,6 +7,9 @@ Der Nutzer startet das Spiel. Zu Beginn bekommt der Nutzer eine ID zugeschrieben
 
 Die Teams bekommen Vorschläge, wo sie ihre Basis gründen können. Dies sind POIs mit GPS-Koordinaten aus einer Open-Data-Source, in der Regel Sehenswürdigkeiten. An dem Punkt, an dem sich die meisten Teammitglieder versammeln wird zur Basis. Hierbei kann sich in einem Teamchat organisiert werden. Sind bei Basen gegründet, werden verschiedene Szenarien rundenweise gespielt.
 
+# Anwendugsfalldiagramm (Vorläufiger Entwurf)
+TODO
+
 # Komponenten
 
 **Kernkomponenten:**
@@ -27,18 +30,15 @@ Die Teams bekommen Vorschläge, wo sie ihre Basis gründen können. Dies sind PO
    1. Spieler haben die möglichkeit virtuelle Objekte (z.B. Flagge) aufzusammeln
    2. Virtuelle Objekte bewegen sich (z.B. durch Spieler) auf der Karte
 
-
-**Zusatzkomponenten**
-
-4. Klassenwahl
+4. Klassenwahl (Zusatzkomponente)
   1. Möglichkeit zwischen verschiedenen Klassen zu wählen, mit unterschiedlichen Fähigkeiten
 
-5. Mauerbau
+5. Mauerbau (Zusatzkomponente)
   1. Plazieren eines Mauerknoten
   2. Ziehen einer Mauerwand zwischen zwei Knoten und Interaktionsmöglichkeiten als virtuelles Hindernis
   3. "Kollisionsabfrage" ob Spieler Mauer berührt bzw. durchschritten hat
 
-6. Geschwindikeitsmessung
+6. Geschwindikeitsmessung (Zusatzkomponente)
   1. Verlust eines Objektes (z.B. Flagge) wenn man sich zu schnell damit bewegt.
 
 7. Power-Ups
@@ -49,15 +49,18 @@ Die Teams bekommen Vorschläge, wo sie ihre Basis gründen können. Dies sind PO
   1. Pingen, einblenden von Positionen
 
 
-## Szenarien
-Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. Die weiteren Szenarien sind erst mal Optional.
+# Szenarien
+Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. Die weiteren Szenarien sind erst mal Optional. Die Nummern unter Komponenten beziehen sich auf die oben genannten.
 ### Capture the Flag
 ####Komponenten
 1. Vollständig
 2. Vollständig
 3. Vollständig
+4. Nein
+5. Nein
+6. Vollständig
 
-####Modi:
+####Beschreibung:
 #####Einzelflagge
 * Jedes Team hat eine Basis
 * Auf der Karte erscheint eine Flagge (ungefähr gleicher Abstand zu beiden Basen)
@@ -76,6 +79,12 @@ Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. Die weite
 
 
 ### Ameinsenrunde
+####Komponenten
+1. Vollständig
+2. Vollständig
+3. Vollständig
+4. Vollständig
+
 * Jeder wählt eine Rolle, entweder Arbeiterin oder Kriegerin. Im eigenen "Bau", der eigenen Basis kann man seine Rolle beliebig ändern.
 * Rollen und Positionen der Spieler sind für alle sichtbar.
 * In der Mitte des Spielfelds gibt es ca. drei "Futterquellen". Läuft eine Arbeiterin zu einer Futterquelle und dann zurück zum Bau, werden ihrem Team Punkte gutgeschrieben.
@@ -87,29 +96,17 @@ Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. Die weite
   * Erreicht eine Arbeiterin den feindlichen Bau wird sie zur Königin, sie kann jetzt alle Ameisen ausschalten.
   * Drohnen sehen für die Gegner aus wie Arbeiterinnen, können Arbeiterinnen ausschalten, werden aber von Kriegerinnen ausgeschaltet.
 
-####Komponenten:
 
-* GPS:
- * Der Server empfängt durchgehend die GPS-Positionen der Spieler
- * Die eigene und gegnerische Basis ist für jeden Spieler sichtbar 
- * Man sieht die GPS-Positionen aller Spieler und deren Rolle (evtl. erst, wenn sie in der Nähe sind)
- * Die Königin ist immer für alle sichtbar
- * Es werden Abstandsmessungen zwischen gegnerischen Kriegern zu Arbeitern durchgeführt
+### "Einkreisen", -mauern
+####Komponenten
+1. Vollständig
+2. Vollständig
+3. Vollständig
+4. Nein
+5. Vollständig
+8. Vollständig
 
-* Chat:
- * Man hat die Möglichkeit mit eigenen Teammitgliedern per Chat zu kommunizieren
-* GUI:
- * Zum Aufnehmen einer Nahrung (Arbeiter) muss ein Button gedrückt werden
- * Zum "Ausschalten" einer gegnerischen Ameise (Krieger) muss ebenfalls ein Button gedrückt werden
- * Es wird eine Warnung ausgegeben, wenn eine Ameise zur Königin wird
-* Powerups (Shop)
- * Drohne
- * Kein Versetzen der Futterstelle
- * mehr Nahrung gleichzeitig tragen
-
-
-### "Einkreisen", -mauern (a)
-####Modi:
+####Beschreibung:
 * Personen:
  * ein Team (Fänger) hat die Aufgabe das andere Team (Läufer) einzufangen
  * das Fänger-Team muss, Mauerknoten einsammeln. Je nach Teamgröße könnte dies wegfallen
@@ -125,43 +122,8 @@ Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. Die weite
  * Fänger müssen die Zugang dazu verhindern
  * sonst wie oben
 
-####Komponenten
-* GPS
- * Der Server benötigt permanent die GPS-Koordinaten der Spieler
- * Die beiden Teams sehen sich nicht
- * Mauerknoten sind virtuelle Objekte auf der Karte
- * Mauerwände können über Vektoren verfasst werden
- * die Verknüpfungen der Mauerknoten sind dem Server bekannt
- * Es werden "Kollisionsabfragen" zwischen Läufer und Mauer gemacht
- * Entsteht ein "Mauer-Vieleck" muss innerhalb der Fläche geprüft werden, ob sich dort ein Läufer Befindet
-* Chat
- * Teams können sich untereinander in einem Textchat organisieren
- * Möglichkeit Positionen zu Pingen, ggf. Ernennung eines Anführers der der spezielle 
-Teamziele zuweist
-* GUI
- * Anzeige der zur Verfügung stehenden Mauerknoten
- * Button zum Plazieren der Mauerknoten mit zusätzlicher Abfrage ob Mauerknoten hier plaziert werden soll
- * Anzeige eines Warnhinweis, wenn Läufer nahe an einer Mauer
-* Power-Ups
- * Mauer für kurze Zeit sichtbar
- * Mauerknoten Zerstören
- * Mauerwände für kurze Zeit passierbar
- * für kurze Zeit Positionen des Gegnerteams sicht
-
-## Features
-
-* Mauern bauen (a)
-* Open Data (b)
-* Geschw. Messung (c)
-* Bleep unter Zug (d)
-* Gruppenchat (e)
-
-
-##Events
-### Ausweichen (Evade)
-Die Teams dürfen sich nicht bis auf einen gewissen Radius nähern. Die Positionen des anderen Teams werden nur kurz angezeigt. Wenn sich die Teams begegnen gibt es Strafen (Noch zu diskutieren). Powerups können die Anzeigezeit des Anderen Teams verlängern.
-
-# Spielemodul
+## Szenarienmodul
+Ein grober Entwurf, aus welchen Modulen sich ein Szenario zusammmensetzen kann, um später einfacher neue Szenarienarten generieren zu können.
 1. POI
   * Personen
   * Sehenswürdigkeiten
@@ -181,3 +143,22 @@ Die Teams dürfen sich nicht bis auf einen gewissen Radius nähern. Die Position
    * Position direkt anzeigen
    * Ping
    * Navigationspfeile
+
+#Systeme (UNDER CONSTRUCTION)
+Das Projekt teilt sich in 2 Systme mit unterschiedlichen Funktionalitäten auf.
+**Client**
+1. Technologien:
+   * Android-App
+   * MAP(DO-TO)
+
+2. Funktionalitäten
+   * GUI
+   * ....
+
+**Server**
+1. Technolgien:
+   * TODO
+
+2. Funtionalitäten
+   * Bereitstellen eines Chats
+   + ....
