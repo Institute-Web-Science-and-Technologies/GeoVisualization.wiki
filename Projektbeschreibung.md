@@ -3,38 +3,26 @@
 Ziel dieses Projektes ist es ein Spiel zu entwickeln, welches mittels Smartphone über einen GPS-Sensor gespielt wird. Die Entwicklung findet auf Android statt. Zwei Teams treten in verschiednen Szenarien gegeneinander an, die für ca. 20-30 Angelegt sind. Es wird Sessions geben, die von Spielern erstellt werden und auf einem Server aufgelistet sind. Diesen Sessions können dann Spieler beitreten und sich für ein Team entscheiden. Sind genug Spieler vorhanden, kann die Session gestartet werden. Verschiedene Szenarien werden gespielt und die Leistung der Teams wird bewertet. Am Ende gibt es ein Gewinner-Team.
 
 # Ablauf
-Der Nutzer startet das Spiel. Zu Beginn bekommt der Nutzer eine ID zugeschrieben und kann einen Nickname wählen. Nun hat er die wahl eine neue Session anzulegen oder einer Session beizutreten. Wird eine Session erstellt, kann der Nutzer einen Namen und ein Passwort festlegen oder die Session "offen" lassen, so das zufällige Spieler beitreten können. Der Session wird eine ID zugewissen. Diese Daten kann der Ersteller anderen Nutzern zukommen lassen, damit sie dem Spiel beitreten können. Der Nutzer kann sich nun für eines von zwei Teams entscheiden. Haben sich genug Nutzer eingefunden, kann das Spiel gestartet werden. Hierzu erfolgt ein Mehrheitsvotum wer bereit ist um die Session zu starten. Sind über die Hälfte der Spieler bereit kann ein Startcountdown erzwungen werden.
+Der Nutzer startet das Spiel. Zu Beginn bekommt der Nutzer eine ID zugeschrieben und kann einen Nickname wählen. Nun hat er die wahl eine neue Session anzulegen oder einer Session beizutreten. Wird eine Session erstellt, kann der Nutzer einen Namen und ein Passwort festlegen oder die Session "offen" lassen, so das zufällige Spieler beitreten können. Der Session wird eine ID zugewissen. Diese Daten kann der Ersteller anderen Nutzern zukommen lassen, damit sie dem Spiel beitreten können. Der Nutzer kann sich nun für eines von zwei Teams entscheiden. Haben sich genug Nutzer eingefunden, kann das Spiel gestartet werden. Hierzu erfolgt ein Mehrheitsvotum wer bereit ist um die Session zu starten. Sind über die Hälfte der Spieler bereit kann ein Startcountdown erzwungen werden, falls Nutzer bereit sind, startet das Spiel direkt. Nun beginnt die Basisgründungsphase.
+
+Die Teams bekommen Vorschläge, wo sie ihre Basis gründen können. Dies sind POIs mit GPS-Koordinaten aus einer Open-Data-Source, in der Regel Sehenswürdigkeiten. An dem Punkt, an dem sich die meisten Teammitglieder versammeln wird zur Basis. Hierbei kann sich in einem Teamchat organisiert werden. Sind bei Basen gegründet, werden verschiedene Szenarien rundenweise gespielt.
 
 # Komponenten
 
-1. Client
+**Kernkomponenten:**
 
-2. Server
+1. Textchat
+   * Möglichkeit der Teams untereinander zu kommunizieren (Client)
+
+2. GPS-Abhängige Komponenten
+   * Anzeigen der Basen (Client
+   * Anzeigen des Zielobjektes (z.B. Flagge) (Client)
+   * Anzeigen der aktuellen Positionen der Teammitglieder (Client)
+
+**Zusatzkomponenten
 
 ## Szenarien
-
-### Basis Gründung
-
-### Area Control
-* Klassisches Domination
-* Teams können Punkte auf der Karte einnehmen, werden dafür mit Punkten pro Zeit belohnt
-* Denkbar sind folgende Modis:
- * Einnahme durch Überzahl
- * Einnahme durch mini-CTF, sprich man bringt einen virtuellen Gegenstand zurück zur Basis, dann gehört einem der Punkt, bis der Gegner das gleiche macht.
-
-#####Komponenten:
-* GPS
- * Der Server empfängt durchgehend die Position aller Spieler
- * Der Server sendet einmal am Anfang der Runde die Position aller Einnahme-Punkte und updated, wenn ein Team einen Punkt einnimmt
- * Die Smartphones senden das Team an den Server, wenn ein Punkt übernommen wird
- * Die Smartphones berechnen die Distanz zu Einnahme-Punkten und senden an den Server, wenn die Person nah genug zum Einnehmen ist
-*GUI
- * Die GUI stellt die Position aller Einnahme-Punkte dar
- * Die GUI zeigt alle verbündeten Spieler an
- * Die GUI stellt für jeden Punkt da, von welchem Team er kontrolliert wird
-* Chat:
- * Man hat die Möglichkeit mit eigenen Teammitgliedern per Chat zu unterhalten
-
+Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. 
 ### Capture the Flag (c)
 ####Modi:
 #####Einzelflagge
@@ -71,6 +59,26 @@ Der Nutzer startet das Spiel. Zu Beginn bekommt der Nutzer eine ID zugeschrieben
 * Powerups (Shop)
  * Man erkennt für eine kurze Zeit die Positionen der gegnerischen Spieler
  * Man darf sich für eine kurze Zeit schneller als die maximal zulässige Bewegungsgeschwindigkeit bewegen, wenn man die Flagge trägt
+
+### Area Control
+* Klassisches Domination
+* Teams können Punkte auf der Karte einnehmen, werden dafür mit Punkten pro Zeit belohnt
+* Denkbar sind folgende Modis:
+ * Einnahme durch Überzahl
+ * Einnahme durch mini-CTF, sprich man bringt einen virtuellen Gegenstand zurück zur Basis, dann gehört einem der Punkt, bis der Gegner das gleiche macht.
+
+#####Komponenten:
+* GPS
+ * Der Server empfängt durchgehend die Position aller Spieler
+ * Der Server sendet einmal am Anfang der Runde die Position aller Einnahme-Punkte und updated, wenn ein Team einen Punkt einnimmt
+ * Die Smartphones senden das Team an den Server, wenn ein Punkt übernommen wird
+ * Die Smartphones berechnen die Distanz zu Einnahme-Punkten und senden an den Server, wenn die Person nah genug zum Einnehmen ist
+*GUI
+ * Die GUI stellt die Position aller Einnahme-Punkte dar
+ * Die GUI zeigt alle verbündeten Spieler an
+ * Die GUI stellt für jeden Punkt da, von welchem Team er kontrolliert wird
+* Chat:
+ * Man hat die Möglichkeit mit eigenen Teammitgliedern per Chat zu unterhalten
 
 ### Ameinsenrunde
 * Jeder wählt eine Rolle, entweder Arbeiterin oder Kriegerin. Im eigenen "Bau", der eigenen Basis kann man seine Rolle beliebig ändern.
