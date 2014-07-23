@@ -19,7 +19,7 @@ Die Teams bekommen Vorschläge, wo sie ihre Basis gründen können. Dies sind PO
    * Anzeigen des Zielobjektes (z.B. Flagge) (Client)
    * Anzeigen der aktuellen Positionen der Teammitglieder (Client)
 
-**Zusatzkomponenten
+**Zusatzkomponenten**
 
 ## Szenarien
 Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. 
