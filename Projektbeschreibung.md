@@ -168,4 +168,5 @@ Das Projekt teilt sich in 2 Systme mit unterschiedlichen Funktionalitäten auf.
    * Bereitstellen eines Chats
    + ....
 
-#Zeitplan (UNDER CONSTRUCTION)
+#Zeitplan
+![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pflichtenheft/Zeitplan_Dummy.png "Zeitplan_Dummy")
