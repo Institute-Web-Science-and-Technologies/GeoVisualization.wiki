@@ -10,7 +10,7 @@ Die Teams bekommen Vorschläge, wo sie ihre Basis gründen können. Dies sind PO
 # Anwendugsfalldiagramm (Vorläufiger Entwurf)
 Diagramm mit App als Focus
 
-![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pflichtenheft/UML/Anwendungsfalldiagram/Anwendungsfalldiagramm.png"Anwendungsfalldiagramm")
+![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pflichtenheft/UML/Anwendungsfalldiagram/Anwendungsfalldiagramm.png "Anwendungsfalldiagramm")
 
 # Komponenten
 
