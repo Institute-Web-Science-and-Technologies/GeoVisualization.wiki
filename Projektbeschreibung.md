@@ -45,13 +45,17 @@ Diagramm mit App als Focus
 6. Geschwindikeitsmessung (Zusatzkomponente)
   1. Verlust eines Objektes (z.B. Flagge) wenn man sich zu schnell damit bewegt.
 
-7. Power-Ups
+7. Power-Ups (Zusatzkomponente)
   1. Aufsammeln und verwenden von Power-Ups
   2. Manipulation von verschiedenen Objekten, Bedingungen während eines Szenarios
 
 8. Erweiterte Kommunikation
   1. Pingen, einblenden von Positionen
 
+9. Navigation
+ 1. Navigationspfeil
+ 2. Sonarscan
+ 3. GPS-Koordinaten einfach als Punkte anzeigen
 
 # Szenarien
 Zunächst wird erst einmal das Szenario "Capture the Flag" realisiert. Die weiteren Szenarien sind erst mal Optional. Die Nummern unter Komponenten beziehen sich auf die oben genannten.
