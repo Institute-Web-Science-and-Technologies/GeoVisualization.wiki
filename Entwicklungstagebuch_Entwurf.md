@@ -1,10 +1,9 @@
-
 ```
 Ein Eintwurf wie das "Entwicklertagebuch" aussehen soll
 ```
 
 
-## KW[Nummer] ([DATUM])
+## KW [Nummer] ([DATUM])
 ### Kommunikation
 ####Ziele:
  1. ....
