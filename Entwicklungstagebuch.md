@@ -34,7 +34,7 @@ Zu 3:
 ####TODO:
 
 
-Zitat der Woche:
+####Zitat der Woche:
 
 _"Ein freier Verstand ist wie eine unbewachte Festung mit offenen Toren." (Scriptor Isador Akios)_
 
@@ -85,7 +85,9 @@ Zu [Nummer]:
 * Punkt [Nummer]
 * ...
 
-Zitat der Woche:
+
+
+####Zitat der Woche:
 
 _"Hoffnung ist der erste Schritt auf der Straße der Enttäuschung" (Scriptor Isador Akios)_
 
