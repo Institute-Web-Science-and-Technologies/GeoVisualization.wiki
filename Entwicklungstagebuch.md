@@ -20,13 +20,6 @@ TODO:
 * Punkt 1
 * Punkt 2
 
-
-
-Zitat der Woche:
-
-_"Ein freier Verstand ist wie eine unbewachte Festung mit offenen Toren." (Scriptor Isador Akios)_
-
-
 ### Karte
 ####Ziele:
  1. Einarbeitung in App Programmierung unter Android
@@ -40,6 +33,9 @@ _"Ein freier Verstand ist wie eine unbewachte Festung mit offenen Toren." (Scrip
 
 TODO:
 
+
+Zitat der Woche:
+
 _"Ein freier Verstand ist wie eine unbewachte Festung mit offenen Toren." (Scriptor Isador Akios)_
 
 
@@ -47,34 +43,33 @@ _"Ein freier Verstand ist wie eine unbewachte Festung mit offenen Toren." (Scrip
 ## KW31 (28.07.-3.08.)
 ### Kommunikation
 ####Ziele:
- 1.  **BITTE EINTRAGEN**
+ **BITTE EINTRAGEN**
+ 1. ... 
 
 #### Probleme:
-
+ **BITTE EINTRAGEN**
 Zu [Nummer]: 
  * .....
 
 
 ####Erreicht:
+**BITTE EINTRAGEN**
+
 * Punkt [Nummer]
  * (Descriptions)
 
 TODO:
+**BITTE EINTRAGEN**
+
 * Punkt [Nummer]
 * ...
-
-
-
-Zitat der Woche:
-
-_"...." (...)_
 
 
 ### Karte
 ####Ziele:
- 1. ....
-
-.....
+ 1. Anzeigen einer Karte
+ 2. Anzeigen der Eigenen Position auf der Karte
+ 3. Anzeigen von virtuellen Objekten
 
 #### Probleme:
 
@@ -92,5 +87,8 @@ TODO:
 
 Zitat der Woche:
 
-_"...." (...)_
+_"Hoffnung ist der erste Schritt auf der Straße der Enttäuschung" (Scriptor Isador Akios)_
 
+
+## KW32 (04.08.-10.08.)
+UNDER_CONSTRUCTION
