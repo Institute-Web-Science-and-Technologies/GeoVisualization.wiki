@@ -16,7 +16,7 @@ Zu 3:
 ####Erreicht:
 * Punkt 3
 
-TODO:
+####TODO:
 * Punkt 1
 * Punkt 2
 
@@ -31,7 +31,7 @@ TODO:
 * Punkt 2 
  * ...
 
-TODO:
+####TODO:
 
 
 Zitat der Woche:
@@ -58,7 +58,7 @@ Zu [Nummer]:
 * Punkt [Nummer]
  * (Descriptions)
 
-TODO:
+####TODO:
 **BITTE EINTRAGEN**
 
 * Punkt [Nummer]
@@ -81,7 +81,7 @@ Zu [Nummer]:
 * Punkt [Nummer]
  * (Descriptions)
 
-TODO:
+####TODO:
 * Punkt [Nummer]
 * ...
 
