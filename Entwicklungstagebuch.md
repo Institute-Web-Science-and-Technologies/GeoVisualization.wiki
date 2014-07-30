@@ -2,7 +2,7 @@
 
 ## KW30 (21.07.-27.07.)
 ### Teams
-##### Ordo Malleus
+#### Ordo Malleus
 * Martin 
 * Malte 
 * Nils
@@ -10,6 +10,7 @@
 #### Ordo Haereticus
 * Patrick
 * Alexandra
+* Jonas
 
 #### Ordo Progressionis Frenus
 * Philipp
