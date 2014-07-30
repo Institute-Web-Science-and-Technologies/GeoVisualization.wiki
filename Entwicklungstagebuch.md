@@ -43,8 +43,8 @@ _"Ein freier Verstand ist wie eine unbewachte Festung mit offenen Toren." (Scrip
 ## KW31 (28.07.-3.08.)
 ### Kommunikation
 ####Ziele:
- **BITTE EINTRAGEN**
- 1. ... 
+ 1. Textchat zwischen 2 Geräten
+ 2. Textchat zwischen beliebigen geräten
 
 #### Probleme:
  **BITTE EINTRAGEN**
