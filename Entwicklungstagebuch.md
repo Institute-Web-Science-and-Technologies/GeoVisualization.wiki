@@ -4,7 +4,7 @@
 ### Kommunikation
 ####Ziele:
  1. Einarbeitung in ZeroMQ
- 2. Bewertung ob XMPP oder Auslagerung von Logiken auf Server
+ 2. Bewertung ob XMPP oder nicht
  3. Erste Server-Client Http Requests senden
 
 #### Probleme:
