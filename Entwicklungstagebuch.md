@@ -1,6 +1,4 @@
 # Entwicklungstagebuch
-
-## KW30 (21.07.-27.07.)
 ### Teams
 #### Ordo Malleus
 * Martin 
@@ -14,6 +12,9 @@
 
 #### Ordo Progressionis Frenus
 * Philipp
+
+## KW30 (21.07.-27.07.)
+
 
 ### Ordo Malleus
 ####Ziele:
