@@ -1,7 +1,20 @@
 # Entwicklungstagebuch
 
 ## KW30 (21.07.-27.07.)
-### Kommunikation
+### Teams
+##### Ordo Malleus
+* Martin 
+* Malte 
+* Nils
+
+#### Ordo Haereticus
+* Patrick
+* Alexandra
+
+#### Ordo Progressionis Frenus
+* Philipp
+
+### Ordo Malleus
 ####Ziele:
  1. Einarbeitung in ZeroMQ
  2. Bewertung ob XMPP oder nicht
@@ -20,7 +33,7 @@ Zu 3:
 * Punkt 1
 * Punkt 2
 
-### Karte
+### Ordo Haereticus
 ####Ziele:
  1. Einarbeitung in App Programmierung unter Android
  2. "Hallo Welt"
@@ -34,14 +47,31 @@ Zu 3:
 ####TODO:
 
 
-####Zitat der Woche:
+### Ordo Progressionis Frenus
+####Ziele:
+ 1. Überarbeitung der Projektbeschreibung
+ 2. Entwerfen eines Zeitplan
+
+####Probleme:
+* Zeitplan zu großzügig angesetzt
+* UML Diagramme zu Nichtssagend
+
+#### Erreicht:
+* Punkt 1
+* Punkt 2
+
+####TODO:
+* Zeitplan Überarbeiten
+* UML Diagramme überarbeiten, bzw. ersetzten
+
+###Zitat der Woche:
 
 _"Ein freier Verstand ist wie eine unbewachte Festung mit offenen Toren." (Scriptor Isador Akios)_
 
 
 
 ## KW31 (28.07.-3.08.)
-### Kommunikation
+### Ordo Malleus
 ####Ziele:
  1. Textchat zwischen 2 Geräten
  2. Textchat zwischen beliebigen geräten
@@ -65,7 +95,7 @@ Zu [Nummer]:
 * ...
 
 
-### Karte
+### Ordo Haereticus
 ####Ziele:
  1. Anzeigen einer Karte
  2. Anzeigen der Eigenen Position auf der Karte
@@ -85,9 +115,19 @@ Zu [Nummer]:
 * Punkt [Nummer]
 * ...
 
+### Ordo Progressionis Frenus
+####Ziele:
+ 1. Überarbeitung des Zeitplan
 
+####Probleme:
+*....
 
-####Zitat der Woche:
+#### Erreicht:
+* ...
+####TODO:
+*...
+
+###Zitat der Woche:
 
 _"Hoffnung ist der erste Schritt auf der Straße der Enttäuschung" (Scriptor Isador Akios)_
 
