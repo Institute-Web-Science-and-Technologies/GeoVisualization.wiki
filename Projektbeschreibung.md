@@ -7,7 +7,7 @@ Der Nutzer startet das Spiel. Zu Beginn bekommt der Nutzer eine ID zugeschrieben
 
 Die Teams bekommen Vorschläge, wo sie ihre Basis gründen können. Dies sind POIs mit GPS-Koordinaten aus einer Open-Data-Source, in der Regel Sehenswürdigkeiten. An dem Punkt, an dem sich die meisten Teammitglieder versammeln wird zur Basis. Hierbei kann sich in einem Teamchat organisiert werden. Sind bei Basen gegründet, werden verschiedene Szenarien rundenweise gespielt.
 
-# Aktivitätsdiagramm(Vorläufiger Entwurf)
+# Aktivitätsdiagram(Vorläufiger Entwurf)
 
 ![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pflichtenheft/UML/Aktivit%C3%A4tsdiagramm/Aktivit%C3%A4tsdiagramm.png "Aktivitätsdiagram")
 
