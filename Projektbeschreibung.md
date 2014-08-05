@@ -1,6 +1,6 @@
 # Beschreibung
 
-Ziel dieses Projektes ist es ein Spiel (App) zu entwickeln, welches mittels Smartphone über einen GPS-Sensor gespielt wird. Die Entwicklung findet auf Android statt. Zwei Teams treten in verschiednen Szenarien gegeneinander an, die für ca. 20-30 Spieler angelegt sind. Es wird Sessions geben, die von Spielern erstellt werden und auf einem Server aufgelistet sind. Diesen Sessions können dann Spieler beitreten und sich für ein Team entscheiden. Sind genug Spieler vorhanden, kann die Session gestartet werden. Verschiedene Szenarien werden gespielt und die Leistung der Teams wird bewertet. Am Ende gibt es ein Gewinner-Team.
+Ziel dieses Projektes ist es einen Prototyp eines Spiel (App) zu entwickeln, welches mittels Smartphone über einen GPS-Sensor gespielt wird. Die Entwicklung findet auf Android statt. Zwei Teams treten in verschiednen Szenarien gegeneinander an, die für ca. 20-30 Spieler angelegt sind. Es wird Sessions geben, die von Spielern erstellt werden und auf einem Server aufgelistet sind. Diesen Sessions können dann Spieler beitreten und sich für ein Team entscheiden. Sind genug Spieler vorhanden, kann die Session gestartet werden. Verschiedene Szenarien werden gespielt und die Leistung der Teams wird bewertet. Am Ende gibt es ein Gewinner-Team.
 
 # Ablauf
 Der Nutzer startet das Spiel. Zu Beginn bekommt der Nutzer eine ID zugeschrieben und kann einen Nickname wählen. Nun hat er die wahl eine neue Session anzulegen oder einer Session beizutreten. Wird eine Session erstellt, kann der Nutzer einen Namen und ein Passwort festlegen oder die Session "offen" lassen, so das zufällige Spieler beitreten können. Der Session wird eine ID zugewissen. Diese Daten kann der Ersteller anderen Nutzern zukommen lassen, damit sie dem Spiel beitreten können. Der Nutzer kann sich nun für eines von zwei Teams entscheiden. Haben sich genug Nutzer eingefunden, kann das Spiel gestartet werden. Hierzu erfolgt ein Mehrheitsvotum wer bereit ist um die Session zu starten. Sind über die Hälfte der Spieler bereit kann ein Startcountdown erzwungen werden, falls Nutzer bereit sind, startet das Spiel direkt. Nun beginnt die Basisgründungsphase.
@@ -24,7 +24,7 @@ Ein grober Entwurf eines Head-up Display
     1. Möglichkeit der Teams untereinander zu kommunizieren (Textchat)
     2. Übermittlung der GPS-Positionen von anderen Mitspielern, und virtuellen Objekten
 
-2. GPS-Abhängige Komponenten
+2. Kartenabhängie Komponenten
    1. Anzeigen der Karte des Spielgebietes
    1. Anzeigen der Basen (Client)
    2. Anzeigen des Zielobjektes (z.B. Flagge)
@@ -37,6 +37,7 @@ Ein grober Entwurf eines Head-up Display
 3. Virtuelle Objekte
    1. Spieler haben die möglichkeit virtuelle Objekte (z.B. Flagge) aufzusammeln
    2. Virtuelle Objekte bewegen sich (z.B. durch Spieler) auf der Karte
+   3. Manuelles setzten von virtuellen Objekten durch z.B. den Session eröffner (Zusatzkomponenten)
 
 4. Klassenwahl (Zusatzkomponente)
   1. Möglichkeit zwischen verschiedenen Klassen zu wählen, mit unterschiedlichen Fähigkeiten
