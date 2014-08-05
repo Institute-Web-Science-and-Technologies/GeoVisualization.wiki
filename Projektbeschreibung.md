@@ -7,10 +7,9 @@ Der Nutzer startet das Spiel. Zu Beginn bekommt der Nutzer eine ID zugeschrieben
 
 Die Teams bekommen Vorschläge, wo sie ihre Basis gründen können. Dies sind POIs mit GPS-Koordinaten aus einer Open-Data-Source, in der Regel Sehenswürdigkeiten. An dem Punkt, an dem sich die meisten Teammitglieder versammeln wird zur Basis. Hierbei kann sich in einem Teamchat organisiert werden. Sind bei Basen gegründet, werden verschiedene Szenarien rundenweise gespielt.
 
-# Anwendugsfalldiagramm (Vorläufiger Entwurf)
-Diagramm mit App als Focus
+# Aktivitätsdiagramm(Vorläufiger Entwurf)
 
-![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pflichtenheft/UML/Anwendungsfalldiagram/Anwendungsfalldiagramm.png "Anwendungsfalldiagramm")
+![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pflichtenheft/UML/Aktivit%C3%A4tsdiagramm/Aktivit%C3%A4tsdiagramm.png "Aktivitätsdiagram")
 
 # HUD Skizze
 Ein grober Entwurf eines Head-up Display
@@ -178,4 +177,4 @@ Das Projekt teilt sich in 2 Systme mit unterschiedlichen Funktionalitäten auf.
    + ....
 
 #Zeitplan
-![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pflichtenheft/Zeitplan_Dummy.png "Zeitplan_Dummy")
+![alt text](https://raw.githubusercontent.com/Institute-Web-Science-and-Technologies/GeoVisualization/master/Pflichtenheft/ZeitplanV2.png "Zeitplan")
