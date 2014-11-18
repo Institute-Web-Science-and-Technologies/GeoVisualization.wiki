@@ -11,6 +11,9 @@
 ## 3. Organisation
 ### 3.1 Arbeitsaufteilung
 ### 3.2 Tools
+#### 3.2.1 Skype
+#### 3.2.1 Emailverteiler
+#### 3.2.3 GitHub
 
 ## 4. Projektentwicklung
 ### 4.1 Historie (Von der Kneipen-App zum GeoSpiel)
