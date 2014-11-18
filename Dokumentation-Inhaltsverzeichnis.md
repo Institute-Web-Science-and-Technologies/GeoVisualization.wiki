@@ -1,0 +1,33 @@
+# Inhaltsverszeichnis
+
+## 1. Vorwort
+
+
+## 2. Hintergrundwissen
+### 2.1 Softwareentwicklung mit Android
+### 2.2 GooglePlay Services
+### 2.3 ZeroMQ
+
+## 3. Organisation
+### 3.1 Arbeitsaufteilung
+### 3.2 Tools
+
+## 4. Projektentwicklung
+### 4.1 Historie (Von der Kneipen-App zum GeoSpiel)
+### 4.2 Features
+### 4.3 Modi
+
+## 5. Projektarchitektur
+
+### 5.1 Der Android Client
+#### 5.1.1 Aufbau der GUI
+#### 5.1.2 Kommunikation
+#### 5.1.3 Sensorik
+#### 5.1.4 Spiellogik
+
+### 5.2 Der ZeroMQ Server
+#### 5.2.1 Aufbau
+#### 5.2.2 Kommunikation
+
+
+
