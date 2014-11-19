@@ -6,7 +6,9 @@
 ## 2. Hintergrundwissen
 ### 2.1 Softwareentwicklung mit Android
 ### 2.2 GooglePlay Services
-### 2.3 ZeroMQ
+### 2.3 OpenStreetMap
+### 2.4 ZeroMQ
+### 2.5 Mathematisches
 
 ## 3. Organisation
 ### 3.1 Arbeitsaufteilung
@@ -25,8 +27,10 @@
 ### 5.1 Der Android Client
 #### 5.1.1 Aufbau der GUI
 #### 5.1.2 Kommunikation
-#### 5.1.3 Sensorik
-#### 5.1.4 Spiellogik
+#### 5.1.4 Die Karte
+##### 5.1.4.1 OpenStreetMap vs. GoogleMaps
+#### 5.1.5 Sensorik
+#### 5.1.6 Spiellogik
 
 ### 5.2 Der ZeroMQ Server
 #### 5.2.1 Aufbau
