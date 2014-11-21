@@ -6,7 +6,7 @@
 ## 2. Hintergrundwissen
 ### 2.1 Softwareentwicklung mit Android
 ### 2.2 GooglePlay Services
-### 2.3 OpenStreetMap
+### 2.3 Google Maps
 ### 2.4 ZeroMQ
 ### 2.5 Mathematisches
 
