@@ -1,14 +1,15 @@
 # Inhaltsverszeichnis
 
 ## 1. Vorwort
-
-
 ## 2. Hintergrundwissen
 ### 2.1 Softwareentwicklung mit Android
-### 2.2 GooglePlay Services
-### 2.3 Google Maps
-### 2.4 ZeroMQ
-### 2.5 Mathematisches
+### 2.2 Kartendarstellung
+#### 2.2.1 GoogleMaps & GooglePlay Services
+#### 2.2.2 OpenStreetMaps 
+### 2.3 Datenübetragung
+#### 2.3.1 Http Requeests
+#### 2.3.2 ZeroMQ
+### 2.4 Mathematisches
 
 ## 3. Organisation
 ### 3.1 Arbeitsaufteilung
@@ -30,6 +31,9 @@
 #### 5.1.4 Die Karte
 ##### 5.1.4.1 OpenStreetMap vs. GoogleMaps
 #### 5.1.5 Sensorik
+##### 5.1.5.1 GPS
+###### 5.1.5.1.1 LocationManager
+###### 5.1.5.1.2 LocationClient
 #### 5.1.6 Spiellogik
 
 ### 5.2 Der ZeroMQ Server
