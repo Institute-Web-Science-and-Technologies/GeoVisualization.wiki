@@ -32,8 +32,8 @@
 ##### 5.1.4.1 OpenStreetMap vs. GoogleMaps
 #### 5.1.5 Sensorik
 ##### 5.1.5.1 GPS
-###### 5.1.5.1.1 LocationManager
-###### 5.1.5.1.2 LocationClient
+###### 5.1.5.1.1 LocationManager vs. Locationclient
+###### 5.1.5.1.2 Fazit
 #### 5.1.6 Spiellogik
 
 ### 5.2 Der ZeroMQ Server
