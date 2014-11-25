@@ -7,7 +7,7 @@
 #### 2.2.1 GoogleMaps & GooglePlay Services
 #### 2.2.2 OpenStreetMaps 
 ### 2.3 Datenübetragung
-#### 2.3.1 Http Requeests
+#### 2.3.1 Http Requests
 #### 2.3.2 ZeroMQ
 ### 2.4 Mathematisches
 
