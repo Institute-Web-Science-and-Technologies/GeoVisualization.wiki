@@ -9,7 +9,7 @@ Evaluierung einzelner Technologien auf Einsetzbarkeit;
 Implementation von Beispielapps auf Android
 ## 1. Einleitung
 ## 2. Features
-### Orientierung mit Hilfe 
+###  
 ### 2.3 Chat
 ### 2.4 Synkronisation zwischen mobilen Endgeräten
 ### 2.5 Einsammeln von Objekten
