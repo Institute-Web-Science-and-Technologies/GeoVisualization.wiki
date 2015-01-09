@@ -27,4 +27,9 @@
 #### TechnoSchrott
 #### Umsetzung mit ZeroMQ
 
+## Implementation
+
+## Fazt
+
+## Further Work
 
