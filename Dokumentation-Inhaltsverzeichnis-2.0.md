@@ -28,7 +28,8 @@ Was gibts schon? haben wir was neu gemacht ?
 ## 3. Technische Lösungen
 ### 3.1 Positionsermittlung
 #### LocationManager vs LocationClient
-#### Genauigkeit (GPS Genauigkeiten, Wlan (Google Location))
+#### Genauigkeit 
+GPS Genauigkeiten, Wlan (Google Location)
 ### Kollisionsabfrage
 #### Kollisionsabfrage über Abstandsmessung
 #### Kollisionsabfrage über Linienintersektion
