@@ -17,15 +17,13 @@ Was gibts schon? haben wir was neu gemacht ?
 
 ## 2. Features
 ### Integration virtueller Objekte in die reale Umgebung
-
 ### Darstellung der realen und virtuellen Umgebung
-### 2.3 Chat
 ### 2.4 Synchronisation zwischen mobilen Endgeräten
 ### 2.6 Kollision virtueller Objekte
 ### 2.5 Einsammeln von Objekten
 ### 2.7 Geschwindigkeitsmessung
-### 2.8 Ant Spiel Features
-### Motion Capturing ?
+### Mensch-Maschine-Kommunikation
+### 2.3 Chat
 
 ## 3. Technische Lösungen
 ### 3.1 Positionsermittlung mit GPS
@@ -40,6 +38,8 @@ Was gibts schon? haben wir was neu gemacht ?
 #### Serverseitige vs Clientseitige Logik
 #### TechnoSchrott
 #### Umsetzung mit ZeroMQ
+### Motion Capturing
+### GUI
 
 ## Implementation einer Beispielapp
 ### Spielidee
@@ -49,7 +49,6 @@ Beschreibung Snake
 Detailierte Beschreibung
 ### Umgesetzte Features
 Darstellung von Objekten auf der Karte
-### GUI
 
 ## Fazt
 
