@@ -1,4 +1,4 @@
-# Inhaltsverszeichnis
+# Inhaltsverzeichnis
 
 Implementation interaktiver Spiele auf mobilen Endgeräten
 
@@ -37,7 +37,7 @@ GPS Genauigkeiten, Wlan (Google Location)
 #### GoogleMaps vs OpenStreetMaps
 ### Server-Client-Kommunikation
 #### Serverseitige vs Clientseitige Logik
-#### TechnoSchrott
+#### Übersicht Server-Technologien
 #### Umsetzung mit ZeroMQ
 ### Motion Capturing
 ### GUI
@@ -51,7 +51,7 @@ Detailierte Beschreibung
 ### Umgesetzte Features
 Darstellung von Objekten auf der Karte
 
-## Fazt
+## Fazit
 
 ## Further Work
 ### Weitere Features
