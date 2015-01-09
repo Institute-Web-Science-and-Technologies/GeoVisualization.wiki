@@ -7,15 +7,25 @@ Frage: Inwieweit ist es möglich interaktive Spiele auf Smartphones oder Tablets
 Formulierung gewünschter Features; 
 Evaluierung einzelner Technologien auf Einsetzbarkeit; 
 Implementation von Beispielapps auf Android
+
 ## 1. Einleitung
+erklärung was wir mit interaktiv meinen (Einbeziehung der physischen Umgebung)
+VR?
+Welche zusätzlichen (auch nicht umgesetzte) Features bieten Smartphones vs Computerspiele vs "Kinderspiele"
+
+Was gibts schon? haben wir was neu gemacht ? 
+
 ## 2. Features
-###  
+### Integration virtueller Objekte in die reale Umgebung
+
+### Darstellung der realen und virtuellen Umgebung
 ### 2.3 Chat
-### 2.4 Synkronisation zwischen mobilen Endgeräten
+### 2.4 Synchronisation zwischen mobilen Endgeräten
+### 2.6 Kollision virtueller Objekte
 ### 2.5 Einsammeln von Objekten
-### 2.6 Kollision von Schlangen
 ### 2.7 Geschwindigkeitsmessung
 ### 2.8 Ant Spiel Features
+### Motion Capturing ?
 
 ## 3. Technische Lösungen
 ### 3.1 Positionsermittlung mit GPS
@@ -38,8 +48,8 @@ Beschreibung Snake
 ### Spiellogik
 Detailierte Beschreibung
 ### Umgesetzte Features
-### Darstellung von Objekten auf der Karte
-### 
+Darstellung von Objekten auf der Karte
+### GUI
 
 ## Fazt
 
