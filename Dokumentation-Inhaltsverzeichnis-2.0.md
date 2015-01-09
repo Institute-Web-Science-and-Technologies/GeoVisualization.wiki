@@ -1,6 +1,6 @@
-# Inhaltsverzeichnis
+# Implementation interaktiver Spiele auf mobilen Endgeräten
 
-Implementation interaktiver Spiele auf mobilen Endgeräten
+# Inhaltsverzeichnis
 
 ## 0. Abstract
 Frage: Inwieweit ist es möglich interaktive Spiele auf Smartphones oder Tablets umzusetzen? 
