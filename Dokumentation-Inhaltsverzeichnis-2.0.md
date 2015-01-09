@@ -42,7 +42,7 @@ GPS Genauigkeiten, Wlan (Google Location)
 ### Motion Capturing
 ### GUI
 
-## Implementation einer Beispielapp
+## 4. Implementation einer Beispielapp
 ### Spielidee
 Warum Snake?
 Beschreibung Snake
@@ -51,8 +51,8 @@ Detailierte Beschreibung
 ### Umgesetzte Features
 Darstellung von Objekten auf der Karte
 
-## Fazit
+## 5. Fazit
 
-## Further Work
+## 6. Further Work
 ### Weitere Features
 ### Weitere Spiele
