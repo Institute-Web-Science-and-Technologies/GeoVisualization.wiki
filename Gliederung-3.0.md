@@ -3,21 +3,27 @@
 # Inhaltsverzeichnis
 
 ## 0. Abstract
-Frage: Inwieweit ist es möglich interaktive Spiele auf Smartphones oder Tablets umzusetzen? 
+Frage: Inwieweit ist es möglich interaktive Spiele, die VR und physische Welt vereinen, auf Smartphones oder Tablets umzusetzen? 
 Formulierung gewünschter Features; 
 Evaluierung einzelner Technologien auf Einsetzbarkeit; 
 Implementation von Beispielapps auf Android
 
 ## 1. Einleitung
 erklärung was wir mit interaktiv meinen (Einbeziehung der physischen Umgebung)
+
 VR?
-Welche zusätzlichen (auch nicht umgesetzte) Features bieten Smartphones vs Computerspiele vs "Kinderspiele"
+
+Welche zusätzlichen (auch nicht umgesetzte) Features bieten Smartphones vs Computerspiele vs "Kinderspiele"/Bewegungsspiele
 
 Was gibts schon? haben wir was neu gemacht ? 
 
 ## Spielideen
 ### Umsetzung virtueller Spiele in der physischen Welt
+Bsp: Snake, Capture the Flag
+
+Zu jeder Spielidee: Popularität/Motivation (max 1 Satz), Regeln (grob), Nennung der Spielkozepte
 ### Integration einer virtuellen Welt in Bewegungsspiele
+Bsp: Verstecken, Fangen?
 
 ## 2. Spielkonzepte
 ### Integration virtueller Objekte in die reale Umgebung
@@ -31,7 +37,7 @@ Was gibts schon? haben wir was neu gemacht ?
 
 ## 3. Technische Lösungen
 ### 3.1 Positionsermittlung
-###### LocationManager vs LocationClient
+#### LocationManager vs LocationClient
 #### Genauigkeit 
 GPS Genauigkeiten, Wlan (Google Location)
 ### Kollisionsabfrage
