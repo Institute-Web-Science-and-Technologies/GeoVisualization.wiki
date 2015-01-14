@@ -21,7 +21,7 @@ Was gibts schon (Geocashing, Ingress) ? haben wir was neu gemacht ?
 
 Warum Android ? 
 
-## Spielideen
+##2. Spielideen
 ### Umsetzung virtueller Spiele in der physischen Welt
 Bsp: Snake, Capture the Flag
 
@@ -29,7 +29,7 @@ Zu jeder Spielidee: Popularität/Motivation (max 1 Satz), Regeln (grob), Nennung
 ### Integration einer virtuellen Welt in Bewegungsspiele
 Bsp: Verstecken, Fangen?
 
-## 2. Spielkonzepte
+## 3. Spielkonzepte
 [zu jedem Konzept: kurze Beschreibung, Links auf die benötigten technischen Lösungen]
 ### Integration virtueller Objekte in die reale Umgebung
 ### Darstellung der realen und virtuellen Umgebung
@@ -40,7 +40,7 @@ Bsp: Verstecken, Fangen?
 ### Mensch-Maschine-Kommunikation
 ### 2.3 Chat
 
-## 3. Technische Lösungen
+## 4. Technische Lösungen
 [bei konkurrierenden Fetures empfehlen sich pro/contra-Tabellen
 ### 3.1 Positionsermittlung
 #### LocationManager vs LocationClient
@@ -61,7 +61,7 @@ Genauigkeit testen, visull aufbereiten
 ### Motion Capturing
 => GUI ist besser
 
-## 4. Implementation einer Beispielapp
+## 5. Implementation einer Beispielapp
 ###Snake
 #### Spielidee
 Warum Snake?
@@ -76,8 +76,8 @@ Beschreibung Snake
 #### Spiellogik
 #### Umgesetzte Features
 
-## 5. Fazit
+## 6. Fazit
 
-## Ausblick
+##7. Ausblick
 ### Weitere Features
 ### Weitere Spiele
