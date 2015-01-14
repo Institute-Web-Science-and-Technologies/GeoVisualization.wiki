@@ -13,9 +13,11 @@ erklärung was wir mit interaktiv meinen (Einbeziehung der physischen Umgebung)
 
 VR?
 
-Welche zusätzlichen (auch nicht umgesetzte) Features bieten Smartphones vs Computerspiele vs "Kinderspiele"/Bewegungsspiele
+Welche zusätzlichen (auch nicht umgesetzte) Features bieten Smartphones vs Computerspiele vs "Kinderspiele"/Bewegungsspiele ?
+wie kann man das Smartphone in einem solchen Spiel einsetzen?
+was ist der Mehrwert Smartphone einzusetzen?
 
-Was gibts schon? haben wir was neu gemacht ? 
+Was gibts schon (Geocashing, Ingress) ? haben wir was neu gemacht ? 
 
 ## Spielideen
 ### Umsetzung virtueller Spiele in der physischen Welt
@@ -26,6 +28,7 @@ Zu jeder Spielidee: Popularität/Motivation (max 1 Satz), Regeln (grob), Nennung
 Bsp: Verstecken, Fangen?
 
 ## 2. Spielkonzepte
+[zu jedem Konzept: kurze Beschreibung, Links auf die benötigten technischen Lösungen]
 ### Integration virtueller Objekte in die reale Umgebung
 ### Darstellung der realen und virtuellen Umgebung
 ### 2.4 Synchronisation zwischen mobilen Endgeräten
@@ -36,10 +39,13 @@ Bsp: Verstecken, Fangen?
 ### 2.3 Chat
 
 ## 3. Technische Lösungen
+[bei konkurrierenden Fetures empfehlen sich pro/contra-Tabellen
 ### 3.1 Positionsermittlung
 #### LocationManager vs LocationClient
 #### Genauigkeit 
 GPS Genauigkeiten, Wlan (Google Location)
+
+Genauigkeit testen, visull aufbereiten
 ### Kollisionsabfrage
 #### Kollisionsabfrage über Abstandsmessung
 #### Kollisionsabfrage über Linienintersektion
@@ -49,8 +55,9 @@ GPS Genauigkeiten, Wlan (Google Location)
 #### Serverseitige vs Clientseitige Logik
 #### Übersicht Server-Technologien
 #### Umsetzung mit ZeroMQ
-### Motion Capturing
 ### GUI
+### Motion Capturing
+=> GUI ist besser
 
 ## 4. Implementation einer Beispielapp
 ### Spielidee
@@ -63,6 +70,6 @@ Darstellung von Objekten auf der Karte
 
 ## 5. Fazit
 
-## 6. Further Work
+## Ausblick
 ### Weitere Features
 ### Weitere Spiele
