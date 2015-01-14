@@ -17,7 +17,9 @@ Welche zusätzlichen (auch nicht umgesetzte) Features bieten Smartphones vs Comp
 wie kann man das Smartphone in einem solchen Spiel einsetzen?
 was ist der Mehrwert Smartphone einzusetzen?
 
-Was gibts schon (Geocashing, Ingress) ? haben wir was neu gemacht ? 
+Was gibts schon (Geocashing, Ingress) ? haben wir was neu gemacht ?
+
+Warum Android ? 
 
 ## Spielideen
 ### Umsetzung virtueller Spiele in der physischen Welt
