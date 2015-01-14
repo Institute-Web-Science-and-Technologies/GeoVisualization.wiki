@@ -34,7 +34,7 @@ Bsp: Verstecken, Fangen?
 ### Integration virtueller Objekte in die physische Umgebung
 ### Darstellung der physischen und virtuellen Umgebung [in einer Karte]
 ### Kompass
-### Arkustische und visuelle Orientierungshilfen
+### [Weitere] Arkustische und visuelle Orientierungshilfen
 ### 2.4 Synchronisation zwischen mobilen Endgeräten
 ### 2.6 Kollision virtueller Objekte
 ### 2.5 Einsammeln von Objekten
