@@ -31,8 +31,10 @@ Bsp: Verstecken, Fangen?
 
 ## 3. Spielkonzepte
 [zu jedem Konzept: kurze Beschreibung, Links auf die benötigten technischen Lösungen]
-### Integration virtueller Objekte in die reale Umgebung
-### Darstellung der realen und virtuellen Umgebung
+### Integration virtueller Objekte in die physische Umgebung
+### Darstellung der physischen und virtuellen Umgebung [in einer Karte]
+### Kompass
+### Arkustische und visuelle Orientierungshilfen
 ### 2.4 Synchronisation zwischen mobilen Endgeräten
 ### 2.6 Kollision virtueller Objekte
 ### 2.5 Einsammeln von Objekten
@@ -47,12 +49,13 @@ Bsp: Verstecken, Fangen?
 #### Genauigkeit 
 GPS Genauigkeiten, Wlan (Google Location)
 
-Genauigkeit testen, visull aufbereiten
+Genauigkeit testen, visuell aufbereiten
 ### Kollisionsabfrage
 #### Kollisionsabfrage über Abstandsmessung
 #### Kollisionsabfrage über Linienintersektion
 ### Kartendarstellung  mit Android
 #### GoogleMaps vs OpenStreetMaps
+### [Motion Capturing?] Ausrichtungs-Sensor
 ### Server-Client-Kommunikation
 #### Serverseitige vs Clientseitige Logik
 #### Übersicht Server-Technologien
@@ -61,7 +64,7 @@ Genauigkeit testen, visull aufbereiten
 ### Motion Capturing
 => GUI ist besser
 
-## 5. Implementation einer Beispielapp
+## 5. Implementation von Beispielapps
 ###Snake
 #### Spielidee
 Warum Snake?
@@ -69,10 +72,9 @@ Beschreibung Snake
 #### Spiellogik
 Detailierte Beschreibung
 #### Umgesetzte Features
-Darstellung von Objekten auf der Karte
+Darstellung von Objekten auf der Karte..
 ###Verstecken
 #### Spielidee
-Beschreibung Snake
 #### Spiellogik
 #### Umgesetzte Features
 
