@@ -60,13 +60,19 @@ Genauigkeit testen, visull aufbereiten
 => GUI ist besser
 
 ## 4. Implementation einer Beispielapp
-### Spielidee
+###Snake
+#### Spielidee
 Warum Snake?
 Beschreibung Snake
-### Spiellogik
+#### Spiellogik
 Detailierte Beschreibung
-### Umgesetzte Features
+#### Umgesetzte Features
 Darstellung von Objekten auf der Karte
+###Verstecken
+#### Spielidee
+Beschreibung Snake
+#### Spiellogik
+#### Umgesetzte Features
 
 ## 5. Fazit
 
