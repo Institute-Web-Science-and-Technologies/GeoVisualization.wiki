@@ -23,15 +23,15 @@ Warum Android ?
 
 Überblick folgende Kapitel
 
-##2. Spielideen
+##2. Spielideen [1 Seite] {Jonas}
 ### Umsetzung virtueller Spiele in der physischen Welt
-Bsp: Snake, Capture the Flag
+Bsp: Snake, Capture the Flag, Domination
 
 Zu jeder Spielidee: Popularität/Motivation (max 1 Satz), Regeln (grob), Nennung der Spielkozepte
 ### Integration einer virtuellen Welt in Bewegungsspiele
-Bsp: Verstecken, Fangen?
+Bsp: Verstecken, Fangen, Topfschlagen?
 
-## 3. Spielkonzepte
+## 3. Spielkonzepte {Jonas}
 [zu jedem Konzept: kurze Beschreibung, Links auf die benötigten technischen Lösungen]
 ### Integration virtueller Objekte in die physische Umgebung
 ### Darstellung der physischen und virtuellen Umgebung [in einer Karte]
@@ -46,28 +46,28 @@ Bsp: Verstecken, Fangen?
 
 ## 4. Technische Lösungen
 [bei konkurrierenden Fetures empfehlen sich pro/contra-Tabellen
-### 3.1 Positionsermittlung
+### 3.1 Positionsermittlung {Philipp, Malte}
 #### LocationManager vs LocationClient
 #### Genauigkeit 
 GPS Genauigkeiten, Wlan (Google Location)
 
 Genauigkeit testen, visuell aufbereiten
-### Kollisionsabfrage
+### Kollisionsabfrage {Nils}
 #### Kollisionsabfrage über Abstandsmessung
-#### Kollisionsabfrage über Linienintersektion
-### Kartendarstellung  mit Android
+#### Kollisionsabfrage über Linienintersektion {Martin}
+### Kartendarstellung  mit Android {Patrick}
 #### GoogleMaps vs OpenStreetMaps
-### [Motion Capturing?] Ausrichtungs-Sensor
+
 ### Server-Client-Kommunikation
-#### Serverseitige vs Clientseitige Logik
-#### Übersicht Server-Technologien
-#### Umsetzung mit ZeroMQ
-### GUI
-### Motion Capturing
-=> GUI ist besser
+#### Serverseitige vs Clientseitige Logik {Nils}
+#### Übersicht Server-Technologien {Nils}
+#### Umsetzung mit ZeroMQ {Malte, Martin}
+### GUI {Philipp}
+### Andere Sensorik
+=> Hitze, Beschleunigungen, Ausrichtung
 
 ## 5. Implementation von Beispielapps
-###Snake
+###Snake {Martin}
 #### Spielidee
 Warum Snake?
 Beschreibung Snake
@@ -82,6 +82,6 @@ Darstellung von Objekten auf der Karte..
 
 ## 6. Fazit
 
-##7. Ausblick
+##7. Ausblick {Alexandra}
 ### Weitere Features
 ### Weitere Spiele
