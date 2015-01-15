@@ -25,46 +25,46 @@ Warum Android ?
 Überblick folgende Kapitel
 
 ##2. Spielideen [1 Seite] {Jonas}
-### Umsetzung virtueller Spiele in der physischen Welt
+###2.1 Umsetzung virtueller Spiele in der physischen Welt
 Bsp: Snake, Capture the Flag, Domination
 
 Zu jeder Spielidee: Popularität/Motivation (max 1 Satz), Regeln (grob), Nennung der Spielkozepte
-### Integration einer virtuellen Welt in Bewegungsspiele
+###2.2 Integration einer virtuellen Welt in Bewegungsspiele
 Bsp: Verstecken, Fangen, Topfschlagen?
 
 ## 3. Spielkonzepte {Jonas}
 [zu jedem Konzept: kurze Beschreibung, Links auf die benötigten technischen Lösungen]
-### Integration virtueller Objekte in die physische Umgebung
-### Darstellung der physischen und virtuellen Umgebung [in einer Karte]
+###3.1 Integration virtueller Objekte in die physische Umgebung
+###3.2 Darstellung der physischen und virtuellen Umgebung [in einer Karte]
 ### Kompass
 ### Arkustische und haptische Orientierungshilfen
-### 2.4 Synchronisation zwischen mobilen Endgeräten
-### 2.6 Kollision virtueller Objekte
-### 2.5 Einsammeln von Objekten
-### 2.7 Geschwindigkeitsmessung
+### Synchronisation zwischen mobilen Endgeräten
+### Kollision virtueller Objekte
+### Einsammeln von Objekten
+### Geschwindigkeitsmessung
 ### Mensch-Maschine-Kommunikation
-### 2.3 Chat
+### Chat
 
 ## 4. Technische Lösungen
 [bei konkurrierenden Fetures empfehlen sich pro/contra-Tabellen
-### 3.1 Positionsermittlung {Philipp, Malte}
+### 4.1 Positionsermittlung {Philipp, Malte}
 #### LocationManager vs LocationClient
 #### Genauigkeit 
 GPS Genauigkeiten, Wlan (Google Location)
 
 Genauigkeit testen, visuell aufbereiten
-### Kollisionsabfrage {Nils}
+###4.2 Kollisionsabfrage {Nils}
 #### Kollisionsabfrage über Abstandsmessung
 #### Kollisionsabfrage über Linienintersektion {Martin}
-### Kartendarstellung  mit Android {Patrick}
+###4.3 Kartendarstellung  mit Android {Patrick}
 #### GoogleMaps vs OpenStreetMaps
 
-### Server-Client-Kommunikation
+###4.4 Server-Client-Kommunikation
 #### Serverseitige vs Clientseitige Logik {Nils}
 #### Übersicht Server-Technologien {Nils}
 #### Umsetzung mit ZeroMQ {Malte, Martin}
-### GUI {Philipp}
-### Andere Sensorik {Patrick}
+###4.5 GUI {Philipp}
+###4.6 Andere Sensorik {Patrick}
 => Hitze, Beschleunigungen, Ausrichtung
 Warum GUI nicht mit Motion Capturing umgesetzt?
 Umsetzung von Kompas und aktustischen und haptischen Orientierungshilfen (Benötigte Sensoren?).
