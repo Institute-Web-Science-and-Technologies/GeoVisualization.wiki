@@ -3,13 +3,14 @@
 # Inhaltsverzeichnis
 
 ## 0. Abstract
-Frage: Inwieweit ist es möglich interaktive Spiele, die VR und physische Welt vereinen, auf Smartphones oder Tablets umzusetzen? 
+Frage: Inwieweit ist es möglich interaktive Spiele, die VR und physische Welt vereinen, auf Smartphones oder Tablets umzusetzen?
 Formulierung gewünschter Features; 
 Evaluierung einzelner Technologien auf Einsetzbarkeit; 
 Implementation von Beispielapps auf Android
 
 ## 1. Einleitung {Patrick}
 erklärung was wir mit interaktiv meinen (Einbeziehung der physischen Umgebung)
+Forschungsfrage: Hierzu wird insbesondere versucht die physische Welt in die virtuelle Welt und umgekehrt
 
 VR?
 
@@ -36,7 +37,7 @@ Bsp: Verstecken, Fangen, Topfschlagen?
 ### Integration virtueller Objekte in die physische Umgebung
 ### Darstellung der physischen und virtuellen Umgebung [in einer Karte]
 ### Kompass
-### [Weitere] Arkustische und visuelle Orientierungshilfen
+### Arkustische und haptische Orientierungshilfen
 ### 2.4 Synchronisation zwischen mobilen Endgeräten
 ### 2.6 Kollision virtueller Objekte
 ### 2.5 Einsammeln von Objekten
@@ -65,6 +66,8 @@ Genauigkeit testen, visuell aufbereiten
 ### GUI {Philipp}
 ### Andere Sensorik {Patrick}
 => Hitze, Beschleunigungen, Ausrichtung
+Warum GUI nicht mit Motion Capturing umgesetzt?
+Umsetzung von Kompas und aktustischen und haptischen Orientierungshilfen (Benötigte Sensoren?).
 
 ## 5. Implementation von Beispielapps
 ###Snake {Martin}
@@ -84,4 +87,7 @@ Darstellung von Objekten auf der Karte..
 
 ##7. Ausblick {Alexandra}
 ### Weitere Features
+Augmented Realitiy (QR-Codes,ect)
+
 ### Weitere Spiele
+Angesprochene Spiele die wir nicht umgesetzt haben.
