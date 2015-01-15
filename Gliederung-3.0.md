@@ -8,7 +8,7 @@ Formulierung gewünschter Features;
 Evaluierung einzelner Technologien auf Einsetzbarkeit; 
 Implementation von Beispielapps auf Android
 
-## 1. Einleitung
+## 1. Einleitung {Patrick}
 erklärung was wir mit interaktiv meinen (Einbeziehung der physischen Umgebung)
 
 VR?
@@ -63,7 +63,7 @@ Genauigkeit testen, visuell aufbereiten
 #### Übersicht Server-Technologien {Nils}
 #### Umsetzung mit ZeroMQ {Malte, Martin}
 ### GUI {Philipp}
-### Andere Sensorik
+### Andere Sensorik {Patrick}
 => Hitze, Beschleunigungen, Ausrichtung
 
 ## 5. Implementation von Beispielapps
@@ -75,12 +75,12 @@ Beschreibung Snake
 Detailierte Beschreibung
 #### Umgesetzte Features
 Darstellung von Objekten auf der Karte..
-###Verstecken
+###Verstecken {Malte}
 #### Spielidee
 #### Spiellogik
 #### Umgesetzte Features
 
-## 6. Fazit
+## 6. Fazit {Nils}
 
 ##7. Ausblick {Alexandra}
 ### Weitere Features
