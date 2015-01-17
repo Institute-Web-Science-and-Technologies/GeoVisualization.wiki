@@ -14,6 +14,8 @@ Forschungsfrage: Hierzu wird insbesondere versucht die physische Welt in die vir
 
 VR?
 
+"Augmented Reality" ?
+
 Welche zusätzlichen (auch nicht umgesetzte) Features bieten Smartphones vs Computerspiele vs "Kinderspiele"/Bewegungsspiele ?
 wie kann man das Smartphone in einem solchen Spiel einsetzen?
 was ist der Mehrwert Smartphone einzusetzen?
