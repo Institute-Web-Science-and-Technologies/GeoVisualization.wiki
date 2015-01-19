@@ -88,12 +88,16 @@ Darstellung von Objekten auf der Karte..
 ## 6. Fazit {Nils}
 
 ##7. Ausblick {Alexandra}
+[Alles was wir nicht mehr geschafft ahben umzusetzen)
 ### Weitere Features
 Welche weiteren Features kann man aus den eingesetzten Sensoren noch rausholen?
 (z.B. Geschwindigkeitsbegrenzung, verschiedenen Rollen(wahl))
+
 Welche weiteren Technologien gibt es?
 (QR-Codes, "Beacons", 3D-Rendering in der Echtwelt etc)
+
 Welche Features könnte man mit weiteren Sensoren/Technologien einbauen?
+
 Inwiefern lässt sich so die Augmented Realitiy-Erfahrung verbessern?
 
 ### Weitere Spiele
