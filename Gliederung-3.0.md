@@ -91,7 +91,7 @@ Darstellung von Objekten auf der Karte..
 [Alles was wir nicht mehr geschafft ahben umzusetzen)
 ### Weitere Features
 Welche weiteren Features kann man aus den eingesetzten Sensoren noch rausholen?
-(z.B. Geschwindigkeitsbegrenzung, verschiedenen Rollen(wahl))
+(z.B. Geschwindigkeitsbegrenzung, verschiedenen Rollen(wahl), bewegte virtuelle Objekte (Quidditch?))
 
 Welche weiteren Technologien gibt es?
 (QR-Codes, "Beacons", 3D-Rendering in der Echtwelt etc)
