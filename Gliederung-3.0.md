@@ -32,7 +32,7 @@ Bsp: Snake, Capture the Flag, Domination
 
 Zu jeder Spielidee: Popularität/Motivation (max 1 Satz), Regeln (grob), Nennung der Spielkozepte
 ###2.2 Integration einer virtuellen Welt in Bewegungsspiele
-Bsp: Verstecken, Fangen, Topfschlagen?
+Bsp: Verstecken, Fangen, Topfschlagen? (Anm.: "Nicht zu sehr Kindergeburtstag")
 
 ## 3. Spielkonzepte {Jonas}
 [zu jedem Konzept: kurze Beschreibung, Links auf die benötigten technischen Lösungen]
@@ -89,7 +89,12 @@ Darstellung von Objekten auf der Karte..
 
 ##7. Ausblick {Alexandra}
 ### Weitere Features
-Augmented Realitiy (QR-Codes,ect)
+Welche weiteren Features kann man aus den eingesetzten Sensoren noch rausholen?
+(z.B. Geschwindigkeitsbegrenzung, verschiedenen Rollen(wahl))
+Welche weiteren Technologien gibt es?
+(QR-Codes, "Beacons", 3D-Rendering in der Echtwelt etc)
+Welche Features könnte man mit weiteren Sensoren/Technologien einbauen?
+Inwiefern lässt sich so die Augmented Realitiy-Erfahrung verbessern?
 
 ### Weitere Spiele
-Angesprochene Spiele die wir nicht umgesetzt haben.
+Angesprochene Spiele die wir nicht umgesetzt haben. (z.B. Ameisen, CtF, interaktive Schnitzeljagd/Stadtführung mit kreativem Einsatz von Augmented Reality,andere Lernspiele?)
